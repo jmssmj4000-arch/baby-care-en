@@ -1122,7 +1122,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
   function renderMonthInfo() {
     var m = MONTH_FEED[S.monthPick] || MONTH_FEED[0];
     var a = ageInfo();
-    var daily = S.weight * 150;
+    var daily = Math.round(S.weight * 150 / 10) * 10;
     var per = daily / m.times;
     $('#monthInfo').innerHTML =
       '<div class="mg"><div class="k">Per feed</div><div class="v" style="font-size:12.5px">' + volRange(m.ml[0], m.ml[1]) + '<small>usual range</small></div></div>' +
