@@ -1140,9 +1140,9 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
     var arr = feedDay();
     var total = arr.reduce(function (s, x) { return s + (x.ml || 0); }, 0);
     $('#stCnt').textContent = String(arr.length);
-    $('#stTotal').textContent = isUs() ? num(mlToOz(total), 1) : String(total);
+    $('#stTotal').textContent = total ? (isUs() ? num(mlToOz(total), 1) : String(total)) : '0';
     $('#stTotalUnit').textContent = volUnit();
-    $('#stAvg').textContent = String(arr.length ? (isUs() ? num(mlToOz(total / arr.length), 1) : Math.round(total / arr.length)) : 0);
+    $('#stAvg').textContent = arr.length ? (isUs() ? num(mlToOz(total / arr.length), 1) : String(Math.round(total / arr.length))) : '0';
     $('#feedToday').textContent = arr.length ? 'last ' + arr[arr.length - 1].t : 'none yet';
     if (!arr.length) {
       $('#feedLogs').innerHTML = '<div class="empty">No feeds logged today. Set the amount and press 🍼.</div>';
@@ -1451,7 +1451,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
       var range = num(lo, 1) === num(hi, 1) ? num(lo, 1) : num(lo, 1) + '–' + num(hi, 1);
       var tsp = num(hi / 5, 1);
       return '<div class="med"><div class="med-top"><h4>' + esc(m.n) + '</h4>' +
-        '<span class="dose">' + range + ' ml<small>≈ ' + tsp + ' tsp · max</small></span></div>' +
+        '<span class="dose">' + range + ' ml<small>top dose ≈ ' + tsp + ' tsp</small></span></div>' +
         '<div class="meta">' + esc(m.brand) + ' · ' + esc(m.from) + ' · every ' + m.gap + ' h · max ' + m.maxDay + ' doses a day</div>' +
         '<div class="pf" style="margin-top:4px">' + esc(m.note) + '</div>' +
         '<div class="act"><button class="ghost" data-med="' + esc(m.id) + '">Log a dose</button>' +
