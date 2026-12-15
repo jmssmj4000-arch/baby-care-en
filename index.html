@@ -2427,15 +2427,16 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
     $('#inSex').value = S.sex === 'female' ? 'female' : 'male';
     S.lastFeedMl = parseInt(LS.get('last_feed_ml', '0'), 10) || 0;
 
+    /* a stored date that no longer parses should not block the app */
+    if (S.birth && isNaN(new Date(S.birth + 'T00:00:00').getTime())) { S.birth = ''; LS.del('birth'); $('#inBirth').value = ''; }
+
     var fp = LS.get('formulaPrice', ''); if (fp && $('#formulaPrice')) $('#formulaPrice').value = fp;
     var fg = LS.get('formulaGram', ''); if (fg && $('#formulaGram')) $('#formulaGram').value = fg;
     var dp = LS.get('diaperPrice', ''); if (dp) $('#diaperPrice').value = dp;
     var dc = LS.get('diaperCountIn', ''); if (dc) $('#diaperCountIn').value = dc;
 
     bind();
-    $$('.snd').forEach(function () { });
-    syncProfileInputs();
-    renderAll();
+    applyUnits();
     updateSleepTimer();
 
     if (!S.birth) {
