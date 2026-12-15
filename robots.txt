@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Google, Bing, Naver(Yeti) and other crawlers may index every page.
+Sitemap: https://jmssmj4000-arch.github.io/baby-care-en/sitemap.xml

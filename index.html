@@ -1,0 +1,2455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J02YE2ZSGN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J02YE2ZSGN');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Baby Care Tracker · Feeding, Diaper, Fever, WHO Growth &amp; Lullabies</title>
+<meta name="description" content="A free baby care tracker in one screen: feed timer with alert, ml and fl oz amounts, diaper and sleep logs, °C/°F fever log with acetaminophen and ibuprofen dose by weight, WHO growth percentiles, vaccine checklist, allergen tracker and lullabies. Everything stays in your own browser.">
+<meta name="keywords" content="baby care tracker, baby feed timer, formula amount by weight, baby sleep tracker, infant fever chart celsius fahrenheit, infant acetaminophen dose calculator, infant ibuprofen dose, WHO growth chart percentile calculator, baby vaccine schedule checklist, baby food allergen tracker, baby milestones, white noise lullaby">
+<link rel="canonical" href="https://jmssmj4000-arch.github.io/baby-care-en/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:title" content="Baby Care Tracker · Feeding, Diaper, Fever &amp; WHO Growth">
+<meta property="og:description" content="Feed timer, diaper and sleep logs, fever log in °C and °F, weight based medicine doses, WHO growth curves, vaccine checklist, allergens and lullabies — one screen, stored only in your browser.">
+<meta property="og:url" content="https://jmssmj4000-arch.github.io/baby-care-en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Baby Care Tracker">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Baby Care Tracker · Feeding, Diaper, Fever &amp; WHO Growth">
+<meta name="twitter:description" content="Feed timer, sleep and diaper logs, °C/°F fever log, weight based doses, WHO growth curves, vaccine checklist and lullabies.">
+<meta name="theme-color" content="#FFFDF8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23FBEBDE%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-size=%2718%27 text-anchor=%27middle%27%3E%F0%9F%8D%BC%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Baby Care Tracker",
+  "url": "https://jmssmj4000-arch.github.io/baby-care-en/",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Any (web browser)",
+  "browserRequirements": "Requires JavaScript",
+  "description": "Free baby care tracker with feed timer, diaper and sleep logs, fever log in °C and °F, weight based acetaminophen and ibuprofen dose calculator, WHO 0-24 month growth percentiles, vaccine checklist, allergen tracker, milestones and lullabies.",
+  "inLanguage": "en",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "featureList": [
+    "Feeding timer with browser alert",
+    "Formula amount guide by age and weight (ml and fl oz)",
+    "Diaper and sleep logging",
+    "Body temperature log in Celsius and Fahrenheit",
+    "Infant acetaminophen and ibuprofen dose calculator",
+    "WHO 0-24 month growth percentile chart",
+    "Infant vaccination checklist",
+    "Allergen introduction tracker",
+    "Lullabies and white noise"
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#FFFDF8; --bg2:#F7F2E8; --bg-glass:rgba(255,253,248,.86);
+  --card:#FFFFFF; --card-2:#FBF6EC;
+  --ink:#2C2A26; --ink-2:#575147; --ink-3:#8B8375;
+  --line:#EADFCB; --line-2:#F1E9DA;
+  --sage:#4E856B; --sage-d:#3C6A54; --sage-soft:#E4EFE7;
+  --apricot:#E08A4F; --apricot-d:#C2703A; --apricot-soft:#FBEBDE;
+  --red:#C2543F; --red-soft:#FAE4DF;
+  --blue:#4C7C9B; --blue-soft:#E3EDF4;
+  --shadow:0 1px 1px rgba(96,74,42,.05), 0 10px 22px -16px rgba(96,74,42,.45);
+  --tape:rgba(224,138,79,.30);
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+  --head:"Nunito","Segoe UI",system-ui,-apple-system,sans-serif;
+  --r:18px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#171513; --bg2:#221F1C; --bg-glass:rgba(23,21,19,.86);
+    --card:#24201C; --card-2:#2B2622;
+    --ink:#F2EBE1; --ink-2:#C9C0B3; --ink-3:#938A7D;
+    --line:#3A332C; --line-2:#332D27;
+    --sage:#7CB79A; --sage-d:#9ACBAF; --sage-soft:#28362E;
+    --apricot:#EFA872; --apricot-d:#F3BC90; --apricot-soft:#382A20;
+    --red:#E5806A; --red-soft:#3C2622;
+    --blue:#8CB6D0; --blue-soft:#24323B;
+    --shadow:0 1px 1px rgba(0,0,0,.35), 0 12px 26px -18px rgba(0,0,0,.9);
+    --tape:rgba(224,138,79,.20);
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:"Nunito",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  background:var(--bg);color:var(--ink);font-size:15px;line-height:1.55;
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;
+  padding-bottom:calc(84px + env(safe-area-inset-bottom));
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(224,138,79,.07), transparent 42%),
+    radial-gradient(circle at 88% 22%, rgba(78,133,107,.07), transparent 40%),
+    radial-gradient(rgba(150,125,90,.055) 1px, transparent 1px);
+  background-size:auto,auto,14px 14px;
+}
+@media (prefers-color-scheme: dark){
+  body::before{background:
+    radial-gradient(circle at 12% 8%, rgba(239,168,114,.08), transparent 42%),
+    radial-gradient(circle at 88% 22%, rgba(124,183,154,.07), transparent 40%),
+    radial-gradient(rgba(255,255,255,.035) 1px, transparent 1px);
+    background-size:auto,auto,14px 14px;}
+}
+h1,h2,h3,h4{font-family:var(--head);font-weight:800;margin:0;letter-spacing:-.2px}
+button{font-family:inherit;font-size:inherit;color:inherit;cursor:pointer;border:none;background:none}
+input,select,textarea{font-family:inherit;font-size:inherit;color:inherit}
+a{color:var(--sage);text-decoration:none}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- header ---------- */
+.top{
+  position:sticky;top:0;z-index:50;
+  background:var(--bg-glass);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+  padding:calc(10px + env(safe-area-inset-top)) 16px 10px;
+}
+.top-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;max-width:980px;margin:0 auto;min-width:0}
+.brand{display:flex;align-items:baseline;gap:8px;min-width:0;flex:1 1 100%}
+@media (min-width:640px){.brand{flex:1 1 auto}}
+.brand h1{font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand .dot{width:7px;height:7px;border-radius:50%;background:var(--apricot);flex:none}
+.baby-pill{
+  display:inline-flex;align-items:center;gap:6px;flex:none;
+  padding:7px 12px 7px 10px;border-radius:999px;
+  background:var(--sage-soft);border:1px solid var(--line);
+  color:var(--sage-d);font-size:12.5px;font-weight:700;white-space:nowrap;
+  transition:transform .15s;
+}
+.baby-pill:active{transform:scale(.97)}
+.baby-pill .chev{font-size:10px;opacity:.6}
+.unit-toggle{display:inline-flex;flex:none;padding:2px;border-radius:999px;background:var(--bg2);border:1px solid var(--line)}
+.unit-toggle button{
+  padding:5px 10px;border-radius:999px;font-size:11.5px;font-weight:800;color:var(--ink-3);
+  letter-spacing:.3px;
+}
+.unit-toggle button.on{background:var(--card);color:var(--sage-d);box-shadow:0 1px 3px rgba(0,0,0,.10)}
+
+/* profile drawer */
+.drawer{max-width:980px;margin:0 auto;overflow:hidden;max-height:0;transition:max-height .28s ease}
+.drawer.open{max-height:480px}
+.drawer-in{
+  margin-top:10px;padding:14px;border-radius:16px;
+  background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);
+}
+.drawer-in h3{font-size:14px;color:var(--ink-2);margin-bottom:10px}
+.field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.field label{font-size:11.5px;color:var(--ink-3);font-weight:700;letter-spacing:.2px}
+.field input,.field select{
+  width:100%;min-width:0;padding:9px 10px;border-radius:11px;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink);
+  font-family:var(--mono);font-size:14px;
+}
+.field select{font-family:"Nunito",sans-serif}
+.field input:focus,.field select:focus{outline:2px solid var(--sage);outline-offset:-1px;border-color:transparent}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form-grid .span2{grid-column:1/-1}
+.drawer-note{margin:10px 0 0;font-size:11.5px;color:var(--ink-3);line-height:1.5}
+
+/* ---------- layout ---------- */
+main{max-width:980px;margin:0 auto;padding:14px 16px 8px;min-width:0;position:relative;z-index:1}
+.tab{display:none;min-width:0;animation:fade .22s ease}
+.tab.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.stack{display:flex;flex-direction:column;gap:12px;min-width:0}
+.cards{display:grid;grid-template-columns:1fr;gap:10px;min-width:0}
+
+/* ---------- card ---------- */
+.card{
+  position:relative;min-width:0;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:16px 14px 14px;box-shadow:var(--shadow);
+}
+.card.tape::before{
+  content:"";position:absolute;top:-6px;left:16px;width:38px;height:13px;
+  background:var(--tape);border-radius:2px;transform:rotate(-2.2deg);
+}
+.card-head{display:flex;align-items:center;gap:8px;margin-bottom:12px;min-width:0}
+.card-head h2{font-size:16.5px;flex:1;min-width:0}
+.card-head .hint{font-size:11.5px;color:var(--ink-3);white-space:nowrap;font-weight:700}
+.ico{font-size:16px;line-height:1;flex:none}
+.sub{font-size:12px;color:var(--ink-3);line-height:1.5}
+.note{
+  font-size:11.5px;color:var(--ink-3);line-height:1.55;
+  background:var(--card-2);border-radius:12px;padding:9px 11px;margin-top:10px;
+}
+.note b{color:var(--ink-2)}
+.sect-title{font-size:12.5px;font-weight:800;color:var(--ink-2);margin:0 0 8px;letter-spacing:.1px}
+
+/* ---------- timer ---------- */
+.timer{
+  font-family:var(--mono);font-size:44px;font-weight:700;letter-spacing:-1.5px;
+  text-align:center;color:var(--sage-d);line-height:1.1;margin:4px 0 2px;
+  font-variant-numeric:tabular-nums;
+}
+.timer.over{color:var(--red)}
+.timer.off{color:var(--ink-3);font-size:34px}
+.timer-cap{text-align:center;font-size:12px;color:var(--ink-3);margin-bottom:14px}
+.timer-cap b{color:var(--ink-2);font-family:var(--mono)}
+@keyframes feedRing{0%,100%{opacity:1}50%{opacity:.25}}
+.timer.ring{animation:feedRing .7s ease-in-out 8}
+
+/* ---------- chips ---------- */
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 4px;margin:0 -2px;
+  -ms-overflow-style:none;scrollbar-width:none;min-width:0}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex:none;padding:7px 12px;border-radius:999px;font-size:12.5px;font-weight:700;
+  background:var(--bg2);color:var(--ink-2);border:1px solid var(--line);
+  white-space:nowrap;transition:.15s;
+}
+.chip.on{background:var(--sage);color:#fff;border-color:var(--sage)}
+@media (prefers-color-scheme: dark){.chip.on{color:#12211A}}
+.chip.sm{padding:5px 10px;font-size:11.5px}
+.chip.warm.on{background:var(--apricot);border-color:var(--apricot);color:#fff}
+@media (prefers-color-scheme: dark){.chip.warm.on{color:#2A1A0D}}
+.row-label{font-size:11.5px;color:var(--ink-3);font-weight:700;margin:12px 0 5px}
+
+/* ---------- feeding controls ---------- */
+.feed-row{display:flex;align-items:center;gap:8px;margin:14px 0 10px;min-width:0}
+.step{
+  flex:none;width:52px;height:46px;border-radius:13px;background:var(--bg2);
+  border:1px solid var(--line);font-family:var(--mono);font-size:13px;font-weight:700;color:var(--ink-2);
+}
+.step:active{background:var(--sage-soft)}
+.ml-box{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:4px;
+  background:var(--bg);border:1px solid var(--line);border-radius:13px;height:46px;padding:0 8px}
+.ml-box input{
+  width:100%;min-width:0;border:none;background:none;text-align:center;
+  font-family:var(--mono);font-size:20px;font-weight:700;color:var(--ink);
+}
+.ml-box input:focus{outline:none}
+.ml-box span{font-size:12px;color:var(--ink-3);flex:none}
+.primary{
+  display:block;width:100%;padding:15px;border-radius:15px;
+  background:var(--sage);color:#fff;font-family:var(--head);font-weight:800;font-size:16px;
+  box-shadow:0 6px 16px -10px var(--sage);transition:.15s;
+}
+@media (prefers-color-scheme: dark){.primary{color:#12211A}}
+.primary:active{transform:scale(.985);background:var(--sage-d)}
+.primary.warm{background:var(--apricot);box-shadow:0 6px 16px -10px var(--apricot)}
+@media (prefers-color-scheme: dark){.primary.warm{color:#2A1A0D}}
+.ghost{
+  padding:10px 14px;border-radius:12px;border:1px solid var(--line);
+  background:var(--bg);font-size:13px;font-weight:700;color:var(--ink-2);white-space:nowrap;
+}
+.ghost:active{background:var(--bg2)}
+.manual{display:flex;align-items:center;gap:8px;margin-top:10px;min-width:0}
+.manual label{font-size:11.5px;color:var(--ink-3);flex:none;font-weight:700}
+.manual input[type=time]{
+  flex:1;min-width:0;padding:9px 10px;border-radius:11px;border:1px solid var(--line);
+  background:var(--bg);font-family:var(--mono);font-size:13.5px;
+}
+.alarm-link{
+  display:flex;align-items:center;justify-content:center;gap:6px;margin-top:10px;
+  width:100%;padding:11px;border-radius:13px;border:1px dashed var(--apricot);
+  background:var(--apricot-soft);color:var(--apricot-d);font-size:13px;font-weight:800;
+  font-family:inherit;cursor:pointer;text-align:center;-webkit-appearance:none;appearance:none;
+  transition:background .16s,color .16s,border-color .16s,transform .1s;
+}
+.alarm-link:active{transform:translateY(1px)}
+.alarm-link.on{border-style:solid;border-color:var(--sage);background:var(--sage-soft);color:var(--sage-d)}
+
+/* ---------- shop links ---------- */
+.buy{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.buy-p{
+  display:inline-flex;align-items:center;gap:3px;padding:5px 10px;border-radius:999px;
+  font-size:11px;font-weight:800;line-height:1.2;text-decoration:none;
+  border:1px solid var(--line);background:var(--bg2);color:var(--ink-2);
+  -webkit-tap-highlight-color:transparent;transition:transform .1s,opacity .16s;
+}
+.buy-p:active{transform:translateY(1px);opacity:.85}
+.buy-p.amz{border-color:rgba(255,153,0,.6);background:rgba(255,153,0,.12);color:#9a5b00}
+@media (prefers-color-scheme: dark){.buy-p.amz{background:rgba(255,153,0,.18);color:#ffb457}}
+.buy-note{margin:10px 0 0;padding:8px 10px;background:var(--card-2);border-radius:10px}
+.buy-note + .cards{margin-top:10px}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;min-width:0}
+.stat{background:var(--card-2);border-radius:13px;padding:10px 8px;text-align:center;min-width:0}
+.stat .v{font-family:var(--mono);font-size:16.5px;font-weight:700;color:var(--ink);line-height:1.2}
+.stat .k{font-size:10.5px;color:var(--ink-3);margin-top:2px;font-weight:700}
+.stat.hl{background:var(--sage-soft)}
+.stat.hl .v{color:var(--sage-d)}
+
+/* ---------- log list ---------- */
+.logs{display:flex;flex-direction:column;gap:6px;margin-top:10px;min-width:0}
+.log{
+  display:flex;align-items:center;gap:9px;padding:9px 10px;border-radius:12px;
+  background:var(--bg2);border:1px solid var(--line-2);min-width:0;
+}
+.log .lt{font-family:var(--mono);font-size:12.5px;color:var(--ink-2);flex:none}
+.log .lm{font-size:13px;font-weight:700;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.log .lm span{font-weight:500;color:var(--ink-3);font-size:12px}
+.del{
+  flex:none;width:26px;height:26px;border-radius:9px;background:var(--card);
+  border:1px solid var(--line);color:var(--ink-3);font-size:13px;line-height:1;
+  display:flex;align-items:center;justify-content:center;
+}
+.del:active{background:var(--red-soft);color:var(--red)}
+.empty{font-size:12.5px;color:var(--ink-3);text-align:center;padding:14px 0}
+
+/* ---------- progress ---------- */
+.bar{height:9px;border-radius:99px;background:var(--bg2);overflow:hidden;border:1px solid var(--line-2)}
+.bar>i{display:block;height:100%;border-radius:99px;background:var(--sage);transition:width .4s ease}
+.bar.warm>i{background:var(--apricot)}
+.bar-meta{display:flex;justify-content:space-between;align-items:baseline;margin-top:6px;font-size:11.5px;color:var(--ink-3)}
+.bar-meta b{font-family:var(--mono);color:var(--ink-2)}
+
+/* ---------- metric grid ---------- */
+.month-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px;min-width:0}
+.mg{background:var(--card-2);border-radius:13px;padding:10px 11px;min-width:0}
+.mg .k{font-size:10.5px;color:var(--ink-3);font-weight:700}
+.mg .v{font-family:var(--mono);font-size:14.5px;font-weight:700;color:var(--ink);line-height:1.3}
+.mg .v small{font-size:10.5px;font-weight:600;color:var(--ink-3);font-family:"Nunito",sans-serif;margin-left:2px;display:block}
+
+/* ---------- calculators / product cards ---------- */
+.calc{background:var(--card-2);border-radius:14px;padding:12px;margin:12px 0;min-width:0}
+.calc-row{display:flex;align-items:center;gap:6px;min-width:0}
+.calc-row input{
+  flex:1;min-width:0;padding:9px 10px;border-radius:10px;border:1px solid var(--line);
+  background:var(--card);font-family:var(--mono);font-size:14px;text-align:right;
+}
+.calc-row .u{font-size:11.5px;color:var(--ink-3);flex:none}
+.calc-res{margin-top:9px;display:flex;align-items:baseline;gap:6px;justify-content:flex-end;font-size:12px;color:var(--ink-3)}
+.calc-res b{font-family:var(--mono);font-size:19px;color:var(--sage-d)}
+.pcard{border:1px solid var(--line);border-radius:14px;padding:11px 12px;background:var(--card);min-width:0}
+.pcard .pname{display:flex;align-items:flex-start;gap:6px;min-width:0}
+.pcard .pname h4{font-size:14px;line-height:1.35;flex:1;min-width:0}
+.pcard .pbrand{font-size:10.5px;color:var(--ink-3);font-weight:700}
+.pcard .pf{font-size:11.5px;color:var(--ink-3);margin-top:5px;line-height:1.45}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px}
+.tag{font-size:10.5px;padding:2px 7px;border-radius:6px;background:var(--bg2);color:var(--ink-2);border:1px solid var(--line-2);font-weight:700}
+.tag.sage{background:var(--sage-soft);color:var(--sage-d);border-color:transparent}
+.stage-list{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px;min-width:0}
+.stage{background:var(--card-2);border-radius:11px;padding:8px;text-align:center;border:1px solid transparent;min-width:0}
+.stage .n{font-size:11.5px;font-weight:800;color:var(--ink-2)}
+.stage .kg{font-family:var(--mono);font-size:10.5px;color:var(--ink-3);margin-top:1px}
+.stage.on{background:var(--sage-soft);border-color:var(--sage)}
+.stage.on .n{color:var(--sage-d)}
+
+/* ---------- temp ---------- */
+.temp-big{display:flex;align-items:center;justify-content:center;gap:10px;margin:6px 0 2px;flex-wrap:wrap}
+.temp-val{font-family:var(--mono);font-size:46px;font-weight:700;letter-spacing:-1.5px;color:var(--ink);line-height:1}
+.temp-val small{font-size:20px;color:var(--ink-3);margin-left:1px}
+.temp-alt{text-align:center;font-size:13px;color:var(--ink-3);font-family:var(--mono);margin-bottom:10px}
+.badge{display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border-radius:8px;font-size:11.5px;font-weight:800}
+.badge.ok{background:var(--sage-soft);color:var(--sage-d)}
+.badge.mid{background:var(--apricot-soft);color:var(--apricot-d)}
+.badge.hot{background:var(--red-soft);color:var(--red)}
+.temp-steps{display:flex;gap:8px;justify-content:center;margin-bottom:12px}
+.temp-steps .step{width:56px}
+
+/* ---------- medicine ---------- */
+.med{border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:9px;background:var(--card);min-width:0}
+.med-top{display:flex;align-items:center;gap:8px;min-width:0}
+.med-top h4{font-size:14px;flex:1;min-width:0}
+.med-top .dose{font-family:var(--mono);font-size:18px;font-weight:700;color:var(--apricot-d);flex:none;text-align:right}
+.med-top .dose small{display:block;font-size:10.5px;font-weight:600;color:var(--ink-3)}
+.med .meta{font-size:11px;color:var(--ink-3);margin-top:3px;line-height:1.5}
+.med .act{display:flex;align-items:center;gap:8px;margin-top:9px;min-width:0}
+.med .act .ghost{padding:7px 11px;font-size:12px}
+.med .cd{font-family:var(--mono);font-size:12px;color:var(--ink-2);flex:1;text-align:right}
+.med .cd.hot{color:var(--red);font-weight:700}
+.warn-box{background:var(--red-soft);color:var(--ink-2);border-radius:12px;padding:10px 11px;font-size:11.5px;line-height:1.55;margin-top:10px}
+.warn-box b{color:var(--red)}
+
+/* ---------- growth chart ---------- */
+.chart-wrap{background:var(--card-2);border-radius:14px;padding:8px 4px 4px;margin-top:10px;min-width:0}
+svg.chart{display:block;width:100%;height:auto}
+.legend{display:flex;gap:12px;justify-content:center;font-size:10.5px;color:var(--ink-3);margin-top:2px;flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:3px;border-radius:2px;margin-right:4px;vertical-align:middle}
+.grow-res{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.grow-line{display:flex;align-items:center;gap:8px;background:var(--card-2);border-radius:12px;padding:10px 12px;min-width:0}
+.grow-line .k{font-size:12px;color:var(--ink-3);flex:none;width:60px;font-weight:700}
+.grow-line .v{font-family:var(--mono);font-size:14px;font-weight:700;flex:none}
+.grow-line .p{font-size:11px;color:var(--sage-d);text-align:right;flex:1;min-width:0;line-height:1.35}
+
+/* ---------- checklist ---------- */
+.check-row{
+  display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:12px;
+  background:var(--bg2);border:1px solid var(--line-2);margin-bottom:5px;min-width:0;
+  width:100%;text-align:left;
+}
+.check-row .bx{
+  flex:none;width:21px;height:21px;border-radius:7px;border:1.5px solid var(--line);
+  background:var(--card);display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:transparent;font-weight:700;
+}
+.check-row.done .bx{background:var(--sage);border-color:var(--sage);color:#fff}
+.check-row.done .lbl{color:var(--ink-3);text-decoration:line-through}
+.check-row .lbl{font-size:13px;flex:1;min-width:0;line-height:1.4}
+.check-row .when{font-size:10.5px;color:var(--ink-3);flex:none;font-weight:700}
+.group-title{
+  font-size:12px;font-weight:800;color:var(--sage-d);margin:14px 0 6px;
+  display:flex;align-items:center;gap:6px;
+}
+.group-title:first-child{margin-top:0}
+.group-title span{font-size:10.5px;color:var(--ink-3);font-weight:700}
+
+/* ---------- food / allergens ---------- */
+.food{
+  display:flex;align-items:center;gap:8px;width:100%;text-align:left;
+  padding:10px 11px;border-radius:12px;background:var(--bg2);
+  border:1px solid var(--line-2);margin-bottom:5px;min-width:0;
+}
+.food .fn{font-size:13px;flex:1;min-width:0}
+.food .st{font-size:10.5px;padding:3px 8px;border-radius:7px;font-weight:800;flex:none;
+  background:var(--card);color:var(--ink-3);border:1px solid var(--line)}
+.food.ok{border-color:var(--sage)}
+.food.ok .st{background:var(--sage-soft);color:var(--sage-d);border-color:transparent}
+.food.warn{border-color:var(--apricot)}
+.food.warn .st{background:var(--apricot-soft);color:var(--apricot-d);border-color:transparent}
+.food .emo{flex:none;font-size:15px}
+
+/* ---------- milestones ---------- */
+.ms{display:flex;flex-direction:column;gap:5px;margin-top:4px}
+.ms-item{display:flex;gap:8px;align-items:flex-start;font-size:12.5px;line-height:1.45;color:var(--ink-2)}
+.ms-item::before{content:"•";color:var(--apricot);font-weight:800;flex:none}
+
+/* ---------- sound ---------- */
+.sounds{display:grid;grid-template-columns:1fr 1fr;gap:9px;min-width:0}
+.snd{
+  border:1px solid var(--line);border-radius:15px;padding:13px 10px;background:var(--card);
+  text-align:center;min-width:0;transition:.18s;
+}
+.snd .se{font-size:24px;display:block;line-height:1.2}
+.snd .sn{font-size:12.5px;font-weight:800;margin-top:5px;color:var(--ink-2);display:block}
+.snd .sd{font-size:10.5px;color:var(--ink-3);margin-top:1px;display:block}
+.snd.on{background:var(--sage-soft);border-color:var(--sage);box-shadow:0 0 0 2px var(--sage-soft)}
+.snd.on .sn{color:var(--sage-d)}
+.snd.on .se{animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:26px;background:none;min-width:0}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:99px;background:var(--line)}
+input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--sage);
+  border:3px solid var(--card);margin-top:-8px;box-shadow:0 1px 4px rgba(0,0,0,.2);
+}
+input[type=range]::-moz-range-track{height:6px;border-radius:99px;background:var(--line)}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--sage);border:3px solid var(--card)}
+.sleep-count{font-family:var(--mono);font-size:12px;color:var(--apricot-d);text-align:center;margin-top:4px}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));
+  transform:translate(-50%,14px);z-index:80;
+  padding:11px 18px;border-radius:13px;max-width:min(88vw,380px);
+  background:var(--ink);color:var(--bg);font-size:13px;font-weight:700;text-align:center;
+  opacity:0;pointer-events:none;transition:.24s;box-shadow:0 10px 30px -12px rgba(0,0,0,.5);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- tab bar ---------- */
+.tabbar{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;
+  background:var(--bg-glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-top:1px solid var(--line);
+  padding:6px 8px calc(6px + env(safe-area-inset-bottom));
+}
+.tabbar-in{display:flex;gap:4px;overflow-x:auto;max-width:980px;margin:0 auto;min-width:0;
+  -ms-overflow-style:none;scrollbar-width:none;}
+.tabbar-in::-webkit-scrollbar{display:none}
+.tbtn{
+  flex:1 0 auto;min-width:54px;display:flex;flex-direction:column;align-items:center;gap:1px;
+  padding:6px 5px;border-radius:12px;color:var(--ink-3);transition:.15s;
+}
+.tbtn .ti{font-size:18px;line-height:1.15}
+.tbtn .tt{font-size:9.5px;font-weight:800;white-space:nowrap;letter-spacing:-.1px}
+.tbtn.on{background:var(--sage-soft);color:var(--sage-d)}
+
+@media (min-width:720px){
+  main{padding:18px 24px 8px}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .cards.tight{grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+  .brand h1{font-size:22px}
+  .timer{font-size:54px}
+  body{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+}
+@media (min-width:1000px){
+  .month-grid{grid-template-columns:repeat(4,1fr)}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-row">
+    <div class="brand"><h1>Baby Care Tracker</h1><span class="dot"></span></div>
+    <button class="baby-pill" id="pill" aria-expanded="false" aria-controls="drawer">
+      <span>🐣</span><span id="pillText" class="mono">loading</span><span class="chev">▾</span>
+    </button>
+    <div class="unit-toggle" role="group" aria-label="Unit system">
+      <button id="unitMetric" class="on" aria-pressed="true">kg·ml·°C</button>
+      <button id="unitUs" aria-pressed="false">lb·oz·°F</button>
+    </div>
+  </div>
+  <div class="drawer" id="drawer">
+    <div class="drawer-in">
+      <h3>Baby profile <span style="font-weight:600;color:var(--ink-3);font-size:11.5px">— change it and every calculation follows</span></h3>
+      <div class="form-grid">
+        <div class="field span2">
+          <label for="inBirth">Date of birth</label>
+          <input type="date" id="inBirth">
+        </div>
+        <div class="field">
+          <label for="inSex">Sex</label>
+          <select id="inSex">
+            <option value="male">Boy</option>
+            <option value="female">Girl</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="inWeight" id="lblWeight">Weight (kg)</label>
+          <input type="number" id="inWeight" step="0.1" min="1" max="30" inputmode="decimal" value="6.0">
+        </div>
+        <div class="field span2">
+          <label for="inHeight" id="lblHeight">Height (cm)</label>
+          <input type="number" id="inHeight" step="0.1" min="30" max="130" inputmode="decimal" value="62.0">
+        </div>
+      </div>
+      <p class="drawer-note">Weight drives the <b>formula target (150 ml/kg/day)</b>, the <b>fever medicine dose</b>, the <b>diaper size</b> and the <b>growth percentile</b>.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= TAB 1 — FEEDING & TIMER ================= -->
+<section class="tab active" id="tab-feed" aria-labelledby="tabbtn-feed">
+  <div class="stack">
+
+    <div class="card tape">
+      <div class="card-head">
+        <span class="ico">🍼</span><h2>Next feed</h2>
+        <span class="hint" id="lastFedHint">no record</span>
+      </div>
+      <div class="timer off" id="feedTimer">--:--:--</div>
+      <div class="timer-cap" id="feedCap">Log the first feed and the countdown starts</div>
+
+      <div class="row-label">Feeding interval</div>
+      <div class="chips" id="intervalChips"></div>
+
+      <div class="feed-row">
+        <button class="step" id="mlMinus" aria-label="less">−</button>
+        <div class="ml-box">
+          <input id="mlInput" type="number" inputmode="decimal" min="0" max="14" step="0.5" value="4" aria-label="Amount fed">
+          <span id="mlUnit">fl oz</span>
+        </div>
+        <button class="step" id="mlPlus" aria-label="more">+</button>
+      </div>
+      <div class="sub" id="mlAlt" style="text-align:center;margin-top:-4px"></div>
+
+      <button class="primary" id="btnFed" style="margin-top:12px">🍼 Fed just now</button>
+
+      <div class="manual">
+        <label for="manualTime">Time instead</label>
+        <input type="time" id="manualTime" aria-label="Feeding time">
+        <button class="ghost" id="btnManual">Log</button>
+      </div>
+
+      <button class="alarm-link" id="alarmLink" type="button" aria-pressed="false">🔔 Turn on feed alert</button>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="ico">📋</span><h2>Today's feeds</h2><span class="hint" id="feedToday">—</span></div>
+      <div class="stats">
+        <div class="stat"><div class="v" id="stCnt">0</div><div class="k">feeds</div></div>
+        <div class="stat hl"><div class="v" id="stTotal">0</div><div class="k" id="stTotalUnit">fl oz</div></div>
+        <div class="stat"><div class="v" id="stAvg">0</div><div class="k">avg / feed</div></div>
+      </div>
+      <div class="logs" id="feedLogs"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="ico">📏</span><h2>How much by age and weight</h2></div>
+      <div class="chips" id="monthChips"></div>
+      <div class="month-grid" id="monthInfo"></div>
+      <div class="note" id="weightTarget"></div>
+      <div class="note">
+        <b>Making a bottle</b> · Use water at least 70 °C / 158 °F (boiled and cooled) if you are preparing powdered formula, then check the temperature on your wrist. Throw away anything left after 2 hours (1 hour once the feed has started). Ready-to-feed formula skips the boiling step — follow the tin.
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="ico">🛒</span><h2>Formula guide and prices</h2><span class="hint" id="formulaCount">—</span></div>
+      <div class="chips" id="formulaFilters"></div>
+
+      <div class="calc">
+        <div class="sect-title">What a tin actually costs</div>
+        <div class="calc-row">
+          <input id="formulaPrice" type="number" inputmode="decimal" placeholder="tub price" aria-label="Formula tub price">
+          <span class="u">$ ÷</span>
+          <input id="formulaGram" type="number" inputmode="decimal" placeholder="grams" aria-label="Formula tub size in grams">
+          <span class="u">g</span>
+        </div>
+        <div class="calc-res">100 g <b id="formulaUnit">—</b></div>
+        <div class="calc-row" style="margin-top:8px">
+          <input id="formulaYield" type="number" inputmode="decimal" placeholder="made volume" aria-label="Fl oz the tub makes">
+          <span class="u">fl oz the tin makes</span>
+        </div>
+        <div class="calc-res">1 fl oz ready <b id="formulaPerOz">—</b></div>
+        <p class="sub" style="margin:8px 0 0">The yield is printed on the tin (often “makes about 90 fl oz”). A baby at 4 fl oz × 6 feeds a day uses about 24 fl oz a day — multiply to get the daily cost.</p>
+      </div>
+
+      <p class="note buy-note">Amazon prices and stock differ by seller and country; the button opens a live Amazon search for the exact product name. Links open in a new tab.</p>
+
+      <div class="cards tight" id="formulaList"></div>
+      <p class="note">Every infant formula sold in the US must meet the same FDA nutrition requirements, and in the EU the same EFSA rules — the expensive tin is not automatically better for your baby. Choose by tolerance (spit-up, gas, allergy) and by what you can buy consistently. Always follow the tin's own dilution.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= TAB 2 — DIAPER & SLEEP ================= -->
+<section class="tab" id="tab-diaper" aria-labelledby="tabbtn-diaper">
+  <div class="stack">
+
+    <div class="card tape">
+      <div class="card-head"><span class="ico">💩</span><h2>One-tap diaper log</h2><span class="hint" id="diaperToday">—</span></div>
+
+      <div class="row-label">Stool colour (pick first, then press the stool button)</div>
+      <div class="chips" id="stoolChips"></div>
+
+      <div class="feed-row" style="margin-top:14px">
+        <button class="primary" id="btnWet" style="flex:1">💧 Wet</button>
+        <button class="primary warm" id="btnPoop" style="flex:1">💩 Dirty</button>
+      </div>
+
+      <div style="margin-top:14px">
+        <div class="bar" id="wetBar"><i style="width:0%"></i></div>
+        <div class="bar-meta">
+          <span>Wet diapers today <b id="wetCnt">0</b></span>
+          <span id="wetMsg">6 or more a day is normal</span>
+        </div>
+      </div>
+      <div class="logs" id="diaperLogs"></div>
+      <p class="note">After the first week, <b>6+ wet diapers a day</b> and pale yellow urine mean enough milk. Fewer wet diapers with a dry mouth, no tears or sunken soft spot are signs to call a doctor the same day.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="ico">😴</span><h2>Sleep timer</h2><span class="hint" id="sleepState">not sleeping</span></div>
+      <div class="timer off" id="sleepTimer">00:00:00</div>
+      <div class="timer-cap" id="sleepCap">Press start when your baby falls asleep</div>
+      <button class="primary" id="btnSleep">😴 Start sleep</button>
+      <div class="stats" style="margin-top:12px">
+        <div class="stat hl"><div class="v" id="sleepTotal">0 h</div><div class="k">today total</div></div>
+        <div class="stat"><div class="v" id="sleepCnt">0</div><div class="k">naps</div></div>
+        <div class="stat"><div class="v" id="sleepLast">—</div><div class="k">last sleep</div></div>
+      </div>
+      <div class="logs" id="sleepLogs"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="ico">👶</span><h2>Diaper size and brands</h2><span class="hint" id="diaperCount">—</span></div>
+      <div class="sect-title">Size by weight</div>
+      <div class="stage-list" id="stageList"></div>
+      <p class="note" id="stageNote">Sizes differ slightly by brand and line. The highlight is a general guide.</p>
+
+      <div class="chips" id="diaperFilters" style="margin-top:12px"></div>
+
+      <div class="calc">
+        <div class="sect-title">Cost per diaper</div>
+        <div class="calc-row">
+          <input id="diaperPrice" type="number" inputmode="decimal" placeholder="box price" aria-label="Diaper box price">
+          <span class="u">$ ÷</span>
+          <input id="diaperCountIn" type="number" inputmode="decimal" placeholder="diapers" aria-label="Diapers in the box">
+          <span class="u">ct</span>
+        </div>
+        <div class="calc-res">1 diaper <b id="diaperUnit">—</b></div>
+      </div>
+
+      <p class="note buy-note">The button opens a live Amazon search for the product line. Sizes and pack counts change often — check the label before you buy.</p>
+
+      <div class="cards tight" id="diaperList"></div>
+      <p class="note">A newborn uses <b>8–12 diapers a day</b>. Buying one size ahead is fine, but skip the bulk case of the size you just grew out of.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= TAB 3 — FEVER & MEDS ================= -->
+<section class="tab" id="tab-temp" aria-labelledby="tabbtn-temp">
+  <div class="stack">
+
+    <div class="card tape">
+      <div class="card-head"><span class="ico">🌡️</span><h2>Temperature log</h2><span class="hint" id="tempWhen">—</span></div>
+      <div class="temp-big">
+        <span class="temp-val mono" id="tempVal">36.8<small>°C</small></span>
+        <span class="badge ok" id="tempBadge">Normal</span>
+      </div>
+      <div class="temp-alt" id="tempAlt">98.2 °F</div>
+      <div class="temp-steps">
+        <button class="step" id="tempMinus">−</button>
+        <button class="step" id="tempPlus">+</button>
+      </div>
+      <div class="row-label">Where you measured</div>
+      <div class="chips" id="tempParts"></div>
+      <button class="primary" id="btnTemp" style="margin-top:14px">🌡️ Log this temperature</button>
+      <div class="warn-box" id="feverWarn" style="display:none"></div>
+      <div class="logs" id="tempLogs"></div>
+      <p class="note">A <b>rectal</b> reading is the reference for babies under 3 months. Armpit (axillary) readings run about 0.5 °C / 0.9 °F lower, ear and forehead readings vary with technique — so a high armpit reading is worth confirming.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="ico">💊</span><h2>Fever medicine dose</h2><span class="hint" id="medW">—</span></div>
+      <div id="medList"></div>
+      <p class="note" id="medNote"></p>
+      <div class="warn-box">
+        <b>Call a doctor now</b> · under 3 months with 38 °C / 100.4 °F or higher (rectal) — go to a doctor before giving any medicine. Also get help for a fever with a stiff neck, trouble breathing, a rash that does not fade when pressed, a seizure, unusual sleepiness, no wet diapers, or a fever over 40 °C / 104 °F.
+      </div>
+      <div class="note">
+        <b>Safety</b> · Never give aspirin to a child (Reye's syndrome). Ibuprofen only from 6 months. Do not combine two products that contain the same ingredient — many cold and teething products do. Doses here assume the concentration printed on the card; if your bottle says something else, recalculate or ask a pharmacist. When in doubt, weigh the baby and call your paediatrician or poison control (US 1-800-222-1222).
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= TAB 4 — GROWTH & VACCINES ================= -->
+<section class="tab" id="tab-growth" aria-labelledby="tabbtn-growth">
+  <div class="stack">
+
+    <div class="card">
+      <div class="card-head"><span class="ico">📈</span><h2>Growth percentile and curve</h2><span class="hint" id="growSex">—</span></div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="growKg" id="lblGrowW">Weight (kg)</label>
+          <input type="number" id="growKg" step="0.1" min="1" max="30" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="growCm" id="lblGrowH">Height (cm)</label>
+          <input type="number" id="growCm" step="0.1" min="30" max="130" inputmode="decimal">
+        </div>
+      </div>
+      <button class="primary" id="btnGrow" style="margin-top:12px">＋ Add today's measurement</button>
+
+      <div class="grow-res" id="growRes"></div>
+
+      <div class="row-label" style="margin-top:14px">Curve</div>
+      <div class="chips" id="growModeChips"></div>
+      <div class="chart-wrap">
+        <svg class="chart" id="growChart" viewBox="0 0 340 190" role="img" aria-label="WHO growth chart, 0 to 24 months"></svg>
+      </div>
+      <div class="legend">
+        <span><i style="background:var(--sage-soft)"></i>3rd–97th percentile</span>
+        <span><i style="background:var(--sage)"></i>50th</span>
+        <span><i style="background:var(--apricot)"></i>your baby</span>
+      </div>
+      <div class="logs" id="growLogs"></div>
+      <p class="note">Curves are the <b>WHO Child Growth Standards</b> for 0–24 months (the same reference the CDC recommends for this age), plotted from the 3rd, 50th and 97th percentile values month by month — rounded, so a point can sit 1–2 % off the official table. What matters is the <b>trend</b>: a baby who follows their own curve is usually fine; a curve that crosses two bands up or down is worth a check-up.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="ico">💉</span><h2>Vaccine checklist</h2><span class="hint" id="vacProg">0 / 0</span></div>
+      <div class="bar" id="vacBar"><i style="width:0%"></i></div>
+      <div id="vacList"></div>
+      <p class="note">Built from the <b>CDC (US) childhood schedule</b> for 0–24 months and the <b>WHO</b> recommended routine immunisations; the UK NHS, EU and other countries differ in timing and in some vaccines (for example BCG at birth in Korea and the UK, rotavirus brand schedules, hep B at birth). Treat this as a tracker, and let your own clinic's schedule decide.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= TAB 5 — SOLIDS & MILESTONES ================= -->
+<section class="tab" id="tab-food" aria-labelledby="tabbtn-food">
+  <div class="stack">
+
+    <div class="card">
+      <div class="card-head"><span class="ico">🥣</span><h2>Starting solids, stage by stage</h2><span class="hint" id="foodStageHint">—</span></div>
+      <div class="chips" id="stageChips"></div>
+      <div class="month-grid" id="stageInfo"></div>
+      <div class="note" id="stageTip"></div>
+      <p class="note">Signs of readiness (around <b>6 months</b>, not before 4): sits with little support, holds the head steady, reaches for food and opens the mouth, and the tongue-thrust reflex has faded. Milk stays the main food until 12 months — solids are practice, not replacement.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="ico">🥕</span><h2>Allergen tracker</h2><span class="hint" id="foodProg">—</span></div>
+      <div id="foodList"></div>
+      <p class="note">Introduce <b>one new allergen at a time</b>, in a small amount, in the morning, then wait 3–5 days. Early introduction of peanut and egg (from about 6 months, not before 4) lowers the chance of allergy — especially with eczema. Tap a row to cycle <b>Not tried → No reaction → Reaction</b>. A reaction means hives, swelling, vomiting or breathing trouble: stop, and <b>call emergency services for breathing trouble</b>.</p>
+    </div>
+
+    <div class="card tape">
+      <div class="card-head"><span class="ico">🌱</span><h2>Milestones by month</h2><span class="hint" id="msHint">—</span></div>
+      <div class="chips" id="msChips"></div>
+      <div class="ms" id="msList"></div>
+      <p class="note">Babies do these at their own pace, and <b>premature babies</b> are usually measured from their due date. Talk to your paediatrician if your baby loses a skill they had, is very stiff or very floppy, does not respond to sound, or does not smile by 3 months.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= TAB 6 — LULLABIES & NOISE ================= -->
+<section class="tab" id="tab-sound" aria-labelledby="tabbtn-sound">
+  <div class="stack">
+
+    <div class="card tape">
+      <div class="card-head"><span class="ico">🎵</span><h2>Lullabies and white noise</h2><span class="hint" id="sndState">off</span></div>
+      <div class="sounds" id="soundGrid"></div>
+
+      <div class="row-label" style="margin-top:16px">Volume</div>
+      <div style="display:flex;align-items:center;gap:10px;min-width:0">
+        <span style="font-size:14px;flex:none">🔈</span>
+        <input type="range" id="volRange" min="0" max="100" value="35" aria-label="Volume">
+        <span class="mono" id="volVal" style="font-size:12px;flex:none;width:34px;text-align:right">35</span>
+      </div>
+
+      <div class="row-label">Auto stop</div>
+      <div class="chips" id="timerChips"></div>
+      <div class="sleep-count" id="sndCountdown"></div>
+
+      <button class="primary" id="btnStop" style="margin-top:14px;background:var(--ink-2)">■ Stop all</button>
+      <p class="note" id="sndNote">The sound plays on this device only. Screens that sleep stop it, so keep the phone plugged in and the screen on. Keep white noise quiet — about the level of a shower in the next room (under 50 dB) and at least a metre from the cot.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="ico">🌙</span><h2>A bedtime routine that works</h2></div>
+      <div class="note" style="background:var(--card-2)">
+        1. Dim the room and keep it quiet (white noise low, under 50 dB)<br>
+        2. Do the same order every night — bath → feed → song → bed<br>
+        3. Put your baby down <b>drowsy but awake</b>, when you see the sleepy cues (yawning, eye rubbing)<br>
+        4. Always on the back, on a firm flat mattress, nothing but a fitted sheet — no pillows, bumpers or loose blankets
+      </div>
+      <p class="note">Safe sleep, per the AAP and the Lullaby Trust: <b>back to sleep, same room as you for the first 6 months</b>, room 16–20 °C / 61–68 °F, no overheating, no hats indoors, and no bed-sharing if anyone has taken alcohol, sedatives or is a smoker.</p>
+    </div>
+
+  </div>
+</section>
+
+  <p class="pub-foot">Every log stays <b>in this browser only</b> and is never sent anywhere. Phone and computer keep separate records. This app is a record-keeper and a reminder — not a diagnosis: for any worry about your baby's health, contact your doctor.</p>
+
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<nav class="tabbar" aria-label="Sections">
+  <div class="tabbar-in" id="tabbar"></div>
+</nav>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------------------------------------------------------------
+     basics
+  --------------------------------------------------------------- */
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var esc = function (s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  };
+  var pad2 = function (n) { return (n < 10 ? '0' : '') + n; };
+  var ymd = function (d) { d = d || new Date(); return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()); };
+  var hhmm = function (d) { return pad2(d.getHours()) + ':' + pad2(d.getMinutes()); };
+  var num = function (n, dp) { return Number(n).toFixed(dp === undefined ? 1 : dp); };
+  var usd = function (n) { return '$' + (Math.round(n * 100) / 100).toFixed(2); };
+
+  var LS = {
+    get: function (k, d) { try { var v = localStorage.getItem('bct_' + k); return v === null ? d : v; } catch (e) { return d; } },
+    set: function (k, v) { try { localStorage.setItem('bct_' + k, v); } catch (e) { } },
+    del: function (k) { try { localStorage.removeItem('bct_' + k); } catch (e) { } },
+    json: function (k, d) {
+      var v = LS.get(k, null); if (v === null) return d;
+      try { return JSON.parse(v); } catch (e) { return d; }
+    },
+    setJson: function (k, v) { LS.set(k, JSON.stringify(v)); }
+  };
+  var SS = {
+    get: function (k, d) { try { var v = sessionStorage.getItem('bct_' + k); return v === null ? d : v; } catch (e) { return d; } },
+    set: function (k, v) { try { sessionStorage.setItem('bct_' + k, v); } catch (e) { } }
+  };
+
+  var toastTimer = null;
+  function toast(msg) {
+    var el = $('#toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove('show'); }, 2300);
+  }
+
+  /* ---------------------------------------------------------------
+     units — internal values are always metric; display follows S.units
+  --------------------------------------------------------------- */
+  var ML_PER_OZ = 29.5735;
+  var KG_PER_LB = 0.45359237;
+  var CM_PER_IN = 2.54;
+
+  function isUs() { return S.units === 'us'; }
+  function mlToOz(ml) { return ml / ML_PER_OZ; }
+  function ozToMl(oz) { return oz * ML_PER_OZ; }
+  function kgToLb(kg) { return kg / KG_PER_LB; }
+  function lbToKg(lb) { return lb * KG_PER_LB; }
+  function cmToIn(cm) { return cm / CM_PER_IN; }
+  function inToCm(i) { return i * CM_PER_IN; }
+  function cToF(c) { return c * 9 / 5 + 32; }
+  function fToC(f) { return (f - 32) * 5 / 9; }
+
+  /* "120 ml (4.1 fl oz)" — primary unit first, the other in brackets */
+  function vol(ml) {
+    ml = Math.round(ml);
+    var oz = num(mlToOz(ml), 1);
+    return isUs() ? oz + ' fl oz (' + ml + ' ml)' : ml + ' ml (' + oz + ' fl oz)';
+  }
+  function volShort(ml) {
+    ml = Math.round(ml);
+    return isUs() ? num(mlToOz(ml), 1) + ' fl oz' : ml + ' ml';
+  }
+  function volUnit() { return isUs() ? 'fl oz' : 'ml'; }
+  function toDisplayVol(ml) { return isUs() ? Math.round(mlToOz(ml) * 10) / 10 : Math.round(ml); }
+  function volRange(lo, hi) {
+    return isUs()
+      ? num(mlToOz(lo), 1) + '–' + num(mlToOz(hi), 1) + ' fl oz (' + lo + '–' + hi + ' ml)'
+      : lo + '–' + hi + ' ml (' + num(mlToOz(lo), 1) + '–' + num(mlToOz(hi), 1) + ' fl oz)';
+  }
+  function fromDisplayVol(v) { return isUs() ? Math.round(ozToMl(v)) : Math.round(v); }
+
+  function wt(kg) {
+    return isUs() ? num(kgToLb(kg), 1) + ' lb (' + num(kg, 1) + ' kg)' : num(kg, 1) + ' kg (' + num(kgToLb(kg), 1) + ' lb)';
+  }
+  function wtShort(kg) { return isUs() ? num(kgToLb(kg), 1) + ' lb' : num(kg, 1) + ' kg'; }
+  function toDisplayW(kg) { return isUs() ? Math.round(kgToLb(kg) * 10) / 10 : Math.round(kg * 10) / 10; }
+  function fromDisplayW(v) { return isUs() ? lbToKg(v) : v; }
+
+  function ht(cm) {
+    return isUs() ? num(cmToIn(cm), 1) + ' in (' + num(cm, 1) + ' cm)' : num(cm, 1) + ' cm (' + num(cmToIn(cm), 1) + ' in)';
+  }
+  function htShort(cm) { return isUs() ? num(cmToIn(cm), 1) + ' in' : num(cm, 1) + ' cm'; }
+  function toDisplayH(cm) { return isUs() ? Math.round(cmToIn(cm) * 10) / 10 : Math.round(cm * 10) / 10; }
+  function fromDisplayH(v) { return isUs() ? inToCm(v) : v; }
+
+  function tp(c) {
+    return isUs() ? num(cToF(c), 1) + ' °F (' + num(c, 1) + ' °C)' : num(c, 1) + ' °C (' + num(cToF(c), 1) + ' °F)';
+  }
+  function tpShort(c) { return isUs() ? num(cToF(c), 1) + ' °F' : num(c, 1) + ' °C'; }
+  function toDisplayT(c) { return isUs() ? Math.round(cToF(c) * 10) / 10 : Math.round(c * 10) / 10; }
+  function fromDisplayT(v) { return isUs() ? fToC(v) : v; }
+
+  /* ---------------------------------------------------------------
+     state
+  --------------------------------------------------------------- */
+  var S = {
+    units: LS.get('units', 'metric') === 'us' ? 'us' : 'metric',
+    birth: LS.get('birth', ''),
+    sex: LS.get('sex', 'male'),
+    weight: parseFloat(LS.get('weight', '6')) || 6,
+    height: parseFloat(LS.get('height', '62')) || 62,
+    interval: parseFloat(LS.get('feed_interval', '3')) || 3,
+    ml: parseInt(LS.get('feed_ml', '120'), 10) || 120,
+    lastFeed: LS.get('last_feed_iso', ''),
+    lastFeedMl: parseInt(LS.get('last_feed_ml', '0'), 10) || 0,
+    tempC: parseFloat(LS.get('temp_last', '36.8')) || 36.8,
+    tempPart: LS.get('temp_part', 'Armpit'),
+    monthPick: parseInt(LS.get('feed_month_pick', '0'), 10),
+    stool: LS.get('stool_pick', 'Mustard yellow'),
+    fFilter: 'All',
+    dFilter: 'All',
+    growMode: 'w',
+    foodStage: parseInt(LS.get('food_stage', '0'), 10),
+    msAge: parseInt(LS.get('ms_age', '0'), 10),
+    timerMin: parseInt(LS.get('snd_timer', '0'), 10),
+    vol: parseInt(LS.get('snd_vol', '35'), 10)
+  };
+  if (isNaN(S.vol)) S.vol = 35;
+  if (isNaN(S.monthPick)) S.monthPick = 0;
+  if (isNaN(S.foodStage)) S.foodStage = 0;
+  if (isNaN(S.msAge)) S.msAge = 0;
+
+  var dayCache = ymd();
+  function dayKey(base) { return base + ':' + dayCache; }
+  var logs = {
+    feed: LS.json(dayKey('feed_log'), []),
+    diaper: LS.json(dayKey('diaper_log'), []),
+    sleep: LS.json(dayKey('sleep_log'), []),
+    temp: LS.json(dayKey('temp_log'), []),
+    med: LS.json(dayKey('med_log'), [])
+  };
+  var sleepActive = LS.get('sleep_active_iso', '');
+
+  function saveLog(name) {
+    LS.setJson(dayKey({ feed: 'feed_log', diaper: 'diaper_log', sleep: 'sleep_log', temp: 'temp_log', med: 'med_log' }[name]), logs[name]);
+  }
+
+  function ageInfo() {
+    if (!S.birth) return { ok: false, days: 0, months: 0, mf: 0 };
+    var b = new Date(S.birth + 'T00:00:00');
+    if (isNaN(b.getTime())) return { ok: false, days: 0, months: 0, mf: 0 };
+    var n = new Date(); n.setHours(0, 0, 0, 0);
+    var days = Math.floor((n - b) / 86400000);
+    var m = (n.getFullYear() - b.getFullYear()) * 12 + (n.getMonth() - b.getMonth());
+    if (n.getDate() < b.getDate()) m--;
+    if (m < 0) m = 0;
+    return { ok: true, days: days, months: m, mf: Math.max(0, days / 30.4375) };
+  }
+
+  /* ---------------------------------------------------------------
+     tab bar
+  --------------------------------------------------------------- */
+  var TABS = [
+    { id: 'feed', i: '🍼', t: 'Feeding' },
+    { id: 'diaper', i: '💩', t: 'Diaper' },
+    { id: 'temp', i: '🌡️', t: 'Fever' },
+    { id: 'growth', i: '📈', t: 'Growth' },
+    { id: 'food', i: '🥣', t: 'Solids' },
+    { id: 'sound', i: '🎵', t: 'Sounds' }
+  ];
+  function buildTabs() {
+    $('#tabbar').innerHTML = TABS.map(function (t) {
+      return '<button class="tbtn" data-tab="' + t.id + '" id="tabbtn-' + t.id + '"><span class="ti">' + t.i + '</span><span class="tt">' + t.t + '</span></button>';
+    }).join('');
+  }
+  function switchTab(id) {
+    if (!TABS.some(function (t) { return t.id === id; })) id = 'feed';
+    $$('.tab').forEach(function (s) { s.classList.toggle('active', s.id === 'tab-' + id); });
+    $$('.tbtn').forEach(function (b) { b.classList.toggle('on', b.dataset.tab === id); });
+    SS.set('active_tab', id);
+    window.scrollTo(0, 0);
+    if (id === 'growth') drawChart();
+  }
+
+  /* ---------------------------------------------------------------
+     header pill + profile
+  --------------------------------------------------------------- */
+  function renderPill() {
+    var a = ageInfo();
+    var txt;
+    if (!a.ok) txt = 'set birthday · ' + wtShort(S.weight);
+    else txt = a.days + ' days · ' + a.months + ' mo · ' + wtShort(S.weight);
+    $('#pillText').textContent = txt;
+  }
+  function syncProfileInputs() {
+    $('#lblWeight').textContent = 'Weight (' + (isUs() ? 'lb' : 'kg') + ')';
+    $('#lblHeight').textContent = 'Height (' + (isUs() ? 'in' : 'cm') + ')';
+    $('#lblGrowW').textContent = 'Weight (' + (isUs() ? 'lb' : 'kg') + ')';
+    $('#lblGrowH').textContent = 'Height (' + (isUs() ? 'in' : 'cm') + ')';
+    $('#inWeight').value = num(toDisplayW(S.weight), 1);
+    $('#inWeight').step = isUs() ? '0.2' : '0.1';
+    $('#inHeight').value = num(toDisplayH(S.height), 1);
+    $('#growKg').step = isUs() ? '0.2' : '0.1';
+    $('#growCm').step = isUs() ? '0.2' : '0.1';
+    $('#mlUnit').textContent = volUnit();
+  }
+  function profileChanged() {
+    var w = parseFloat($('#inWeight').value);
+    var h = parseFloat($('#inHeight').value);
+    if (w > 0) S.weight = fromDisplayW(w);
+    if (h > 0) S.height = fromDisplayH(h);
+    S.birth = $('#inBirth').value || '';
+    S.sex = $('#inSex').value === 'female' ? 'female' : 'male';
+    LS.set('birth', S.birth);
+    LS.set('sex', S.sex);
+    LS.set('weight', String(S.weight));
+    LS.set('height', String(S.height));
+    renderAll();
+  }
+
+  /* ---------------------------------------------------------------
+     TAB 1 — feeding
+  --------------------------------------------------------------- */
+  var INTERVALS = [2, 2.5, 3, 3.5, 4, 4.5];
+
+  var MONTH_FEED = [
+    { m: 0, l: '0–1 mo', ml: [60, 90], times: 8, gap: '2–3 h' },
+    { m: 1, l: '1–2 mo', ml: [90, 120], times: 7, gap: '2.5–3 h' },
+    { m: 2, l: '2–3 mo', ml: [120, 150], times: 7, gap: '3 h' },
+    { m: 3, l: '3–4 mo', ml: [150, 180], times: 6, gap: '3–3.5 h' },
+    { m: 4, l: '4–5 mo', ml: [180, 200], times: 6, gap: '3.5–4 h' },
+    { m: 5, l: '5–6 mo', ml: [190, 210], times: 5, gap: '4 h' },
+    { m: 6, l: '6–7 mo', ml: [200, 230], times: 5, gap: '4 h' },
+    { m: 7, l: '7–9 mo', ml: [200, 240], times: 4, gap: '4–4.5 h' },
+    { m: 9, l: '9–11 mo', ml: [200, 240], times: 4, gap: '4.5 h' },
+    { m: 11, l: '11–12 mo', ml: [200, 250], times: 3, gap: '4.5–5 h' },
+    { m: 13, l: '12 mo+', ml: [240, 250], times: 2, gap: '3 solids + 2 milks' }
+  ];
+
+  var FORMULAS = [
+    { n: 'Similac 360 Total Care', b: 'Similac / Abbott', g: 1040, t: 'Standard', f: 'HMO blend close to breast milk oligosaccharides; the main US cow\'s-milk standard line.', q: 'Similac 360 Total Care infant formula powder' },
+    { n: 'Enfamil NeuroPro', b: 'Enfamil / Mead Johnson', g: 1070, t: 'Standard', f: 'MFGM and DHA blend; wide US availability and small ready-to-feed bottles.', q: 'Enfamil NeuroPro infant formula powder' },
+    { n: 'Kendamil Classic', b: 'Kendamil', g: 800, t: 'Standard', f: 'Whole-milk UK formula, no palm oil or fish oil; strong following in the US and UK.', q: 'Kendamil Classic infant formula' },
+    { n: 'Aptamil Profutura', b: 'Aptamil / Danone', g: 800, t: 'Standard', f: 'European standard premium line, sold across the EU and UK.', q: 'Aptamil Profutura infant formula' },
+    { n: 'HiPP Combiotik', b: 'HiPP', g: 800, t: 'Organic', f: 'EU organic, with probiotics; German-made, widely imported.', q: 'HiPP Combiotik organic infant formula' },
+    { n: 'Holle Bio', b: 'Holle', g: 400, t: 'Organic', f: 'Demeter organic, minimal ingredient list; popular in Europe.', q: 'Holle Bio organic infant formula' },
+    { n: 'Bobbie Original', b: 'Bobbie', g: 400, t: 'Organic', f: 'US organic, grass-fed cows, no corn syrup solids.', q: 'Bobbie organic infant formula' },
+    { n: 'Earth\'s Best Organic', b: 'Earth\'s Best', g: 660, t: 'Organic', f: 'USDA organic standard line from Hain.', q: 'Earths Best organic infant formula' },
+    { n: 'Enfamil Gentlease', b: 'Enfamil / Mead Johnson', g: 963, t: 'Gentle', f: 'Partly hydrolysed milk protein for gas and fussiness.', q: 'Enfamil Gentlease infant formula' },
+    { n: 'Similac Sensitive', b: 'Similac / Abbott', g: 1040, t: 'Gentle', f: 'Lactose-reduced for gas and loose stools.', q: 'Similac Sensitive infant formula' },
+    { n: 'Similac Alimentum', b: 'Similac / Abbott', g: 363, t: 'Specialty', f: 'Extensively hydrolysed (hypoallergenic) for cow\'s-milk protein allergy.', q: 'Similac Alimentum hypoallergenic formula' },
+    { n: 'Nutramigen', b: 'Enfamil / Mead Johnson', g: 561, t: 'Specialty', f: 'Extensively hydrolysed; the usual first step for milk protein allergy.', q: 'Enfamil Nutramigen hypoallergenic formula' },
+    { n: 'Enfamil AR', b: 'Enfamil / Mead Johnson', g: 771, t: 'Specialty', f: 'Added rice starch for reflux and spit-up.', q: 'Enfamil AR added rice formula' },
+    { n: 'Puramino', b: 'Enfamil / Mead Johnson', g: 400, t: 'Specialty', f: 'Amino-acid based, for severe allergy — usually on a doctor\'s advice.', q: 'Enfamil Puramino amino acid formula' },
+    { n: 'Kabrita Goat', b: 'Kabrita', g: 800, t: 'Goat & A2', f: 'Goat-milk formula with A2 beta-casein; gentle on digestion for some babies.', q: 'Kabrita goat milk infant formula' },
+    { n: 'Aussie Bubs Goat', b: 'Bubs Australia', g: 800, t: 'Goat & A2', f: 'Australian goat-milk formula, widely exported.', q: 'Bubs goat milk infant formula' },
+    { n: 'A2 Platinum', b: 'a2 Milk', g: 800, t: 'Goat & A2', f: 'A2 beta-casein cow\'s milk, sold in Australia, NZ and the US.', q: 'a2 Platinum infant formula' },
+    { n: 'ByHeart Whole Nutrition', b: 'ByHeart', g: 680, t: 'Standard', f: 'US start-up formula with whole milk and an own-production chain.', q: 'ByHeart infant formula' }
+  ];
+  function fCats() { return ['All', 'Standard', 'Organic', 'Gentle', 'Specialty', 'Goat & A2']; }
+
+  function amazonUrl(q) { return 'https://www.amazon.com/s?k=' + encodeURIComponent(q); }
+  function buyLinks(q) {
+    return '<div class="buy"><a class="buy-p amz" href="' + amazonUrl(q) + '" target="_blank" rel="noopener nofollow sponsored">Amazon ↗</a></div>';
+  }
+
+  function renderIntervalChips() {
+    $('#intervalChips').innerHTML = INTERVALS.map(function (h) {
+      var on = Math.abs(h - S.interval) < 0.01 ? ' on' : '';
+      return '<button class="chip' + on + '" data-h="' + h + '">' + h + ' h</button>';
+    }).join('');
+  }
+
+  function renderMonthChips() {
+    $('#monthChips').innerHTML = MONTH_FEED.map(function (m, i) {
+      return '<button class="chip' + (i === S.monthPick ? ' on' : '') + '" data-mi="' + i + '">' + m.l + '</button>';
+    }).join('');
+  }
+
+  function renderMonthInfo() {
+    var m = MONTH_FEED[S.monthPick] || MONTH_FEED[0];
+    var a = ageInfo();
+    var daily = S.weight * 150;
+    var per = daily / m.times;
+    $('#monthInfo').innerHTML =
+      '<div class="mg"><div class="k">Per feed</div><div class="v" style="font-size:12.5px">' + volRange(m.ml[0], m.ml[1]) + '<small>usual range</small></div></div>' +
+      '<div class="mg"><div class="k">Interval</div><div class="v">' + m.gap + '</div></div>' +
+      '<div class="mg"><div class="k">Feeds a day</div><div class="v">' + m.times + '<small>including night feeds</small></div></div>' +
+      '<div class="mg"><div class="k">From weight</div><div class="v">' + vol(Math.round(per / 5) * 5) + '<small>150 ml/kg ÷ ' + m.times + ' feeds</small></div></div>';
+    $('#weightTarget').innerHTML = '<b>' + wt(S.weight) + ' × 150 ml/kg = ' + volShort(daily) + '</b> a day is the usual target. ' +
+      'Split into ' + m.times + ' feeds that is about <b>' + volShort(Math.round(per / 5) * 5) + '</b> each. ' +
+      (a.ok ? 'Your baby is <b>' + a.months + ' months</b>, so compare with the ' + m.l + ' guide above.' : 'Add the birthday and this follows your baby\'s age.');
+  }
+
+  function feedDay() { return logs.feed.slice().sort(function (x, y) { return x.ms - y.ms; }); }
+
+  function renderFeedLogs() {
+    var arr = feedDay();
+    var total = arr.reduce(function (s, x) { return s + (x.ml || 0); }, 0);
+    $('#stCnt').textContent = String(arr.length);
+    $('#stTotal').textContent = isUs() ? num(mlToOz(total), 1) : String(total);
+    $('#stTotalUnit').textContent = volUnit();
+    $('#stAvg').textContent = String(arr.length ? (isUs() ? num(mlToOz(total / arr.length), 1) : Math.round(total / arr.length)) : 0);
+    $('#feedToday').textContent = arr.length ? 'last ' + arr[arr.length - 1].t : 'none yet';
+    if (!arr.length) {
+      $('#feedLogs').innerHTML = '<div class="empty">No feeds logged today. Set the amount and press 🍼.</div>';
+      return;
+    }
+    $('#feedLogs').innerHTML = arr.map(function (x) {
+      var i = logs.feed.indexOf(x);
+      var val = x.ml > 0 ? volShort(x.ml) : 'time only';
+      return '<div class="log"><span class="lt">' + esc(x.t) + '</span>' +
+        '<span class="lm">' + val + ' <span>' + (x.manual ? 'manual' : '') + '</span></span>' +
+        '<button class="del" data-del-feed="' + i + '" aria-label="delete">✕</button></div>';
+    }).join('');
+  }
+
+  function nextFeedTime() {
+    if (!S.lastFeed) return null;
+    var t = new Date(S.lastFeed);
+    if (isNaN(t.getTime())) return null;
+    return new Date(t.getTime() + S.interval * 3600000);
+  }
+
+  function updateFeedTimer() {
+    var nx = nextFeedTime();
+    var el = $('#feedTimer'), cap = $('#feedCap'), hint = $('#lastFedHint');
+    if (!nx) {
+      el.textContent = '--:--:--'; el.className = 'timer off';
+      cap.textContent = 'Log the first feed and the countdown starts';
+      hint.textContent = 'no record';
+      return;
+    }
+    var last = new Date(S.lastFeed);
+    hint.textContent = 'last ' + hhmm(last) + (S.lastFeedMl ? ' · ' + volShort(S.lastFeedMl) : '');
+    var diff = nx.getTime() - Date.now();
+    var over = diff < 0;
+    var sec = Math.floor(Math.abs(diff) / 1000);
+    var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+    el.textContent = (over ? '+' : '') + pad2(h) + ':' + pad2(m) + ':' + pad2(s);
+    el.className = 'timer' + (over ? ' over' : '');
+    cap.innerHTML = 'Next feed <b>' + hhmm(nx) + '</b> · every ' + S.interval + ' h' +
+      (over ? ' · <span style="color:var(--red);font-weight:700">' + Math.floor(sec / 60) + ' min past due</span>' : '');
+    renderAlarmLink();
+    checkFeedAlarm(nx);
+  }
+
+  function doFeed(ms, ml, manual) {
+    var d = new Date(ms);
+    logs.feed.push({ ms: ms, t: hhmm(d), ml: ml, manual: !!manual });
+    logs.feed.sort(function (a, b) { return a.ms - b.ms; });
+    saveLog('feed');
+    S.lastFeed = d.toISOString();
+    S.lastFeedMl = ml;
+    LS.set('last_feed_iso', S.lastFeed);
+    LS.set('last_feed_ml', String(ml));
+    renderFeedLogs();
+    updateFeedTimer();
+    toast(ml > 0 ? volShort(ml) + ' feed logged at ' + hhmm(d) + ' 🍼' : 'Feed time ' + hhmm(d) + ' logged 🍼');
+  }
+
+  function renderFormula() {
+    $('#formulaFilters').innerHTML = fCats().map(function (f) {
+      return '<button class="chip sm' + (f === S.fFilter ? ' on' : '') + '" data-ff="' + esc(f) + '">' + esc(f) + '</button>';
+    }).join('');
+    var list = FORMULAS.filter(function (f) { return S.fFilter === 'All' || f.t === S.fFilter; });
+    $('#formulaCount').textContent = list.length + ' products';
+    $('#formulaList').innerHTML = list.map(function (f) {
+      return '<div class="pcard"><div class="pname"><div style="flex:1;min-width:0">' +
+        '<h4>' + esc(f.n) + '</h4><div class="pbrand">' + esc(f.b) + ' · ' + f.g + ' g tin</div></div></div>' +
+        '<div class="pf">' + esc(f.f) + '</div>' +
+        '<div class="tags"><span class="tag sage">' + esc(f.t) + '</span></div>' +
+        buyLinks(f.q) + '</div>';
+    }).join('');
+  }
+
+  function renderFormulaCalc() {
+    var p = parseFloat($('#formulaPrice').value);
+    var g = parseFloat($('#formulaGram').value);
+    var y = parseFloat($('#formulaYield').value);
+    $('#formulaUnit').textContent = (p > 0 && g > 0) ? usd(p / g * 100) : '—';
+    $('#formulaPerOz').textContent = (p > 0 && y > 0) ? usd(p / y) : '—';
+  }
+
+  /* ---------------------------------------------------------------
+     TAB 2 — diaper & sleep
+  --------------------------------------------------------------- */
+  var STOOLS = ['Mustard yellow', 'Green', 'Loose', 'Firm'];
+  var STOOL_LABEL = { 'Mustard yellow': 'Mustard yellow', 'Green': 'Green', 'Loose': 'Loose / watery', 'Firm': 'Firm / pellets' };
+
+  var DIAPERS = [
+    { b: 'Pampers', n: 'Swaddlers', t: ['Tape', 'Newborn'], f: 'The usual US newborn diaper: wetness indicator, soft liner.', q: 'Pampers Swaddlers diapers' },
+    { b: 'Pampers', n: 'Baby Dry', t: ['Tape', 'Overnight'], f: 'Long absorbency, a common night nappy.', q: 'Pampers Baby Dry diapers' },
+    { b: 'Pampers', n: 'Cruisers', t: ['Pants'], f: 'Stretchy pull-up style for crawling babies.', q: 'Pampers Cruisers 360 diapers' },
+    { b: 'Pampers', n: 'Pure Protection', t: ['Tape', 'Eco / sensitive'], f: 'No lotions or perfume, plant-based liner.', q: 'Pampers Pure Protection diapers' },
+    { b: 'Huggies', n: 'Little Snugglers', t: ['Tape', 'Newborn'], f: 'Pocketed back waistband that catches runny newborn stool.', q: 'Huggies Little Snugglers diapers' },
+    { b: 'Huggies', n: 'Snug & Dry', t: ['Tape', 'Overnight'], f: 'Value absorbency for daytime and night.', q: 'Huggies Snug and Dry diapers' },
+    { b: 'Huggies', n: 'Little Movers', t: ['Pants'], f: 'Shaped for walking and climbing.', q: 'Huggies Little Movers diapers' },
+    { b: 'Huggies', n: 'Special Delivery', t: ['Tape', 'Eco / sensitive'], f: 'Hypoallergenic, plant-based materials.', q: 'Huggies Special Delivery diapers' },
+    { b: 'The Honest Company', n: 'Clean Conscious', t: ['Tape', 'Eco / sensitive'], f: 'Plant-based, no chlorine bleaching, playful prints.', q: 'The Honest Company diapers' },
+    { b: 'Coterie', n: 'The Diaper', t: ['Tape', 'Overnight'], f: 'Premium absorbency, very soft, higher price per diaper.', q: 'Coterie baby diapers' },
+    { b: 'Seventh Generation', n: 'Free & Clear', t: ['Tape', 'Eco / sensitive'], f: 'Unbleached, no fragrances; a sensitive-skin option.', q: 'Seventh Generation Free and Clear diapers' },
+    { b: 'Hello Bello', n: 'Premium', t: ['Tape', 'Eco / sensitive'], f: 'Subscription brand with plant-based core.', q: 'Hello Bello diapers' },
+    { b: 'Dyper', n: 'Bamboo', t: ['Tape', 'Eco / sensitive'], f: 'Bamboo viscose, compostable option.', q: 'Dyper bamboo diapers' },
+    { b: 'Kirkland Signature', n: 'Supreme', t: ['Tape'], f: 'Costco bulk value, made by a major manufacturer.', q: 'Kirkland Signature diapers' },
+    { b: 'Mama Bear', n: 'Gentle Touch', t: ['Tape'], f: 'Amazon\'s own brand, low cost per diaper.', q: 'Mama Bear diapers' },
+    { b: 'Millie Moon', n: 'Luxury Diapers', t: ['Tape', 'Overnight'], f: 'Target brand, soft and absorbent for the price.', q: 'Millie Moon diapers' },
+    { b: 'Thirsties', n: 'Cloth (one-size)', t: ['Cloth'], f: 'Reusable cloth pocket diaper, one size from birth.', q: 'Thirsties cloth diapers' },
+    { b: 'Sweet Pea', n: 'Cloth (one-size)', t: ['Cloth'], f: 'Reusable cover and insert system.', q: 'Sweet Pea cloth diaper cover' }
+  ];
+  function dCats() { return ['All', 'Tape', 'Pants', 'Overnight', 'Eco / sensitive', 'Cloth']; }
+
+  var STAGES = [
+    { n: 'Newborn', kg: [0, 4.5] },
+    { n: 'Size 1', kg: [3.0, 5.0] },
+    { n: 'Size 2', kg: [4.5, 6.5] },
+    { n: 'Size 3', kg: [6.5, 10.0] },
+    { n: 'Size 4', kg: [9.0, 14.0] },
+    { n: 'Size 5', kg: [12.0, 17.0] },
+    { n: 'Size 6', kg: [15.0, 20.0] },
+    { n: 'Size 7', kg: [18.0, 25.0] }
+  ];
+  function stageIndex(kg) {
+    var i, best = 0;
+    for (i = 0; i < STAGES.length; i++) {
+      if (kg >= STAGES[i].kg[0]) best = i;
+    }
+    return best;
+  }
+  function stageLabel(s) {
+    if (s.kg[0] === 0) return 'up to ' + wtShort(4.5);
+    return wtShort(s.kg[0]) + '–' + wtShort(s.kg[1]);
+  }
+
+  function renderStoolChips() {
+    $('#stoolChips').innerHTML = STOOLS.map(function (s) {
+      return '<button class="chip sm' + (s === S.stool ? ' on' : '') + '" data-stool="' + esc(s) + '">' + esc(STOOL_LABEL[s]) + '</button>';
+    }).join('');
+  }
+
+  function renderDiaperLogs() {
+    var arr = logs.diaper.slice().sort(function (a, b) { return a.ms - b.ms; });
+    var wet = arr.filter(function (x) { return x.kind === 'wet'; }).length;
+    var poop = arr.filter(function (x) { return x.kind === 'poop'; }).length;
+    $('#wetCnt').textContent = String(wet);
+    $('#diaperToday').textContent = wet + ' wet · ' + poop + ' dirty';
+    var bar = $('#wetBar');
+    var pct = Math.min(100, wet / 6 * 100);
+    bar.firstElementChild.style.width = pct + '%';
+    bar.className = 'bar' + (wet >= 6 ? '' : ' warm');
+    $('#wetMsg').innerHTML = wet >= 6
+      ? '<span style="color:var(--sage-d);font-weight:800">enough (6+)</span>'
+      : (6 - wet) + ' more to reach 6';
+    if (!arr.length) {
+      $('#diaperLogs').innerHTML = '<div class="empty">The Wet and Dirty buttons log a diaper in one tap.</div>';
+      return;
+    }
+    $('#diaperLogs').innerHTML = arr.map(function (x) {
+      var i = logs.diaper.indexOf(x);
+      var label = x.kind === 'wet' ? '💧 wet' : '💩 dirty' + (x.stool ? ' · ' + STOOL_LABEL[x.stool] : '');
+      return '<div class="log"><span class="lt">' + esc(x.t) + '</span><span class="lm">' + esc(label) + '</span>' +
+        '<button class="del" data-del-diaper="' + i + '" aria-label="delete">✕</button></div>';
+    }).join('');
+  }
+
+  function renderDiaperStages() {
+    var idx = stageIndex(S.weight);
+    $('#stageList').innerHTML = STAGES.map(function (s, i) {
+      return '<div class="stage' + (i === idx ? ' on' : '') + '"><div class="n">' + s.n + '</div><div class="kg">' + stageLabel(s) + '</div></div>';
+    }).join('');
+    $('#stageNote').innerHTML = 'At <b>' + wt(S.weight) + '</b> the usual fit is <b>' + STAGES[idx].n + '</b> (' + stageLabel(STAGES[idx]) + '). ' +
+      'Brands cut their sizes a little differently — a baby between two sizes usually does better in the larger one at night.';
+  }
+
+  function renderDiaperList() {
+    $('#diaperFilters').innerHTML = dCats().map(function (f) {
+      return '<button class="chip sm' + (f === S.dFilter ? ' on' : '') + '" data-df="' + esc(f) + '">' + esc(f) + '</button>';
+    }).join('');
+    var list = DIAPERS.filter(function (d) { return S.dFilter === 'All' || d.t.indexOf(S.dFilter) >= 0; });
+    $('#diaperCount').textContent = list.length + ' lines';
+    $('#diaperList').innerHTML = list.map(function (d) {
+      return '<div class="pcard"><div class="pname"><div style="flex:1;min-width:0">' +
+        '<h4>' + esc(d.n) + '</h4><div class="pbrand">' + esc(d.b) + '</div></div></div>' +
+        '<div class="pf">' + esc(d.f) + '</div>' +
+        '<div class="tags">' + d.t.map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('') + '</div>' +
+        buyLinks(d.q) + '</div>';
+    }).join('');
+  }
+
+  function renderDiaperCalc() {
+    var p = parseFloat($('#diaperPrice').value), c = parseFloat($('#diaperCountIn').value);
+    $('#diaperUnit').textContent = (p > 0 && c > 0) ? usd(p / c) : '—';
+  }
+
+  function updateSleepTimer() {
+    var el = $('#sleepTimer'), btn = $('#btnSleep'), st = $('#sleepState');
+    if (sleepActive) {
+      var start = new Date(sleepActive);
+      var sec = Math.max(0, Math.floor((Date.now() - start.getTime()) / 1000));
+      var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+      el.textContent = pad2(h) + ':' + pad2(m) + ':' + pad2(s);
+      el.className = 'timer';
+      $('#sleepCap').innerHTML = 'started <b>' + hhmm(start) + '</b> · sleeping';
+      btn.textContent = '☀️ Awake now';
+      st.textContent = 'sleeping';
+    } else {
+      el.textContent = '00:00:00';
+      el.className = 'timer off';
+      $('#sleepCap').textContent = 'Press start when your baby falls asleep';
+      btn.textContent = '😴 Start sleep';
+      st.textContent = 'not sleeping';
+    }
+  }
+
+  function renderSleepLogs() {
+    var arr = logs.sleep.slice().sort(function (a, b) { return a.ms - b.ms; });
+    var totalMs = arr.reduce(function (s, x) { return s + x.min * 60000; }, 0);
+    var h = Math.floor(totalMs / 3600000), m = Math.round((totalMs % 3600000) / 60000);
+    $('#sleepTotal').textContent = h + ' h' + (m ? ' ' + m + ' m' : '');
+    $('#sleepCnt').textContent = arr.length + '';
+    $('#sleepLast').textContent = arr.length ? arr[arr.length - 1].min + ' min' : '—';
+    if (!arr.length) {
+      $('#sleepLogs').innerHTML = '<div class="empty">Log the start and the wake-up and today\'s total is added up for you.</div>';
+      return;
+    }
+    $('#sleepLogs').innerHTML = arr.map(function (x) {
+      var i = logs.sleep.indexOf(x);
+      return '<div class="log"><span class="lt">' + esc(x.from) + '–' + esc(x.to) + '</span>' +
+        '<span class="lm">' + x.min + ' min <span>sleep</span></span>' +
+        '<button class="del" data-del-sleep="' + i + '" aria-label="delete">✕</button></div>';
+    }).join('');
+  }
+
+  /* ---------------------------------------------------------------
+     TAB 3 — temperature & medicine
+  --------------------------------------------------------------- */
+  var MEDS = [
+    {
+      id: 'acet', n: 'Acetaminophen', brand: 'Tylenol Infant / Children\'s · 160 mg / 5 ml',
+      mgPerKg: [10, 15], conc: 32, gap: 4, maxDay: 5, from: 'from birth (dose by weight)',
+      note: 'Relieves pain and fever. Does not treat inflammation. Never more than 5 doses in 24 hours.'
+    },
+    {
+      id: 'ibu', n: 'Ibuprofen', brand: 'Motrin / Advil Infant · 100 mg / 5 ml',
+      mgPerKg: [5, 10], conc: 20, gap: 6, maxDay: 4, from: 'from 6 months only',
+      note: 'Also reduces inflammation (ear pain, teething). Give with food. Not under 6 months, not when dehydrated or vomiting.'
+    }
+  ];
+  var TEMP_PARTS = ['Armpit', 'Ear', 'Forehead', 'Rectal'];
+
+  /* thresholds in °C — 38.0 °C is 100.4 °F, the usual fever line */
+  function tempStatus(t) {
+    if (t >= 39.5) return { k: 'hot', n: 'High fever', m: 'call your doctor today' };
+    if (t >= 38.0) return { k: 'hot', n: 'Fever', m: 'consider medicine and watch your baby' };
+    if (t >= 37.5) return { k: 'mid', n: 'Slightly raised', m: 'offer fluids, re-check in 30 minutes' };
+    return { k: 'ok', n: 'Normal', m: '' };
+  }
+
+  function renderTemp() {
+    $('#tempVal').innerHTML = tpShort(S.tempC).replace(/ (.*)/, '<small>$1</small>');
+    $('#tempAlt').textContent = isUs() ? num(S.tempC, 1) + ' °C' : num(cToF(S.tempC), 1) + ' °F';
+    var st = tempStatus(S.tempC);
+    var b = $('#tempBadge');
+    b.className = 'badge ' + st.k;
+    b.textContent = st.n;
+    $('#tempParts').innerHTML = TEMP_PARTS.map(function (p) {
+      return '<button class="chip sm' + (p === S.tempPart ? ' on' : '') + '" data-part="' + p + '">' + p + '</button>';
+    }).join('');
+    var a = ageInfo();
+    var warn = $('#feverWarn');
+    if (warn) {
+      var show = a.ok && S.tempC >= 38.0 && (a.days < 90 || S.tempC >= 40);
+      warn.style.display = show ? 'block' : 'none';
+      if (show) {
+        warn.innerHTML = a.days < 90
+          ? '<b>Under 3 months and ' + tp(S.tempC) + '</b> — call your doctor or emergency number now, before giving any fever medicine.'
+          : '<b>' + tp(S.tempC) + ' is a high fever</b> — call your doctor or emergency number now.';
+      }
+    }
+    var arr = logs.temp.slice().sort(function (x, y) { return x.ms - y.ms; });
+    $('#tempWhen').textContent = arr.length ? 'last ' + arr[arr.length - 1].t : 'no record';
+    if (!arr.length) {
+      $('#tempLogs').innerHTML = '<div class="empty">Log a reading and today\'s pattern appears here.</div>';
+    } else {
+      $('#tempLogs').innerHTML = arr.map(function (x) {
+        var i = logs.temp.indexOf(x);
+        var s2 = tempStatus(x.v);
+        return '<div class="log"><span class="lt">' + esc(x.t) + '</span>' +
+          '<span class="lm">' + tpShort(x.v) + ' <span>' + esc(x.part) + ' · ' + s2.n + '</span></span>' +
+          '<button class="del" data-del-temp="' + i + '" aria-label="delete">✕</button></div>';
+      }).join('');
+    }
+  }
+
+  function medLast(id) {
+    var arr = logs.med.filter(function (m) { return m.id === id; }).sort(function (a, b) { return a.ms - b.ms; });
+    return arr.length ? arr[arr.length - 1] : null;
+  }
+  function medLastAny() {
+    var arr = logs.med.slice().sort(function (a, b) { return a.ms - b.ms; });
+    return arr.length ? arr[arr.length - 1] : null;
+  }
+
+  function renderMeds() {
+    $('#medW').textContent = wtShort(S.weight);
+    var html = MEDS.map(function (m) {
+      var lo = S.weight * m.mgPerKg[0] / m.conc;
+      var hi = S.weight * m.mgPerKg[1] / m.conc;
+      var range = num(lo, 1) === num(hi, 1) ? num(lo, 1) : num(lo, 1) + '–' + num(hi, 1);
+      var tsp = num(hi / 5, 1);
+      return '<div class="med"><div class="med-top"><h4>' + esc(m.n) + '</h4>' +
+        '<span class="dose">' + range + ' ml<small>≈ ' + tsp + ' tsp · max</small></span></div>' +
+        '<div class="meta">' + esc(m.brand) + ' · ' + esc(m.from) + ' · every ' + m.gap + ' h · max ' + m.maxDay + ' doses a day</div>' +
+        '<div class="pf" style="margin-top:4px">' + esc(m.note) + '</div>' +
+        '<div class="act"><button class="ghost" data-med="' + esc(m.id) + '">Log a dose</button>' +
+        '<span class="cd" id="cd-' + esc(m.id) + '">&nbsp;</span></div></div>';
+    }).join('');
+    html += '<div id="crossInfo" class="note" style="margin-top:4px"></div>';
+    $('#medList').innerHTML = html;
+    $('#medNote').innerHTML = 'Calculated for <b>' + wt(S.weight) + '</b>: acetaminophen <b>10–15 mg/kg</b>, ibuprofen <b>5–10 mg/kg</b>. ' +
+      'The doses assume the concentrations above — infant drops and children\'s suspension are often the same 160 mg/5 ml for acetaminophen but <b>not always</b>, so read your own bottle.';
+    updateMedCountdowns();
+  }
+
+  function updateMedCountdowns() {
+    MEDS.forEach(function (m) {
+      var el = document.getElementById('cd-' + m.id);
+      if (!el) return;
+      var last = medLast(m.id);
+      if (!last) { el.textContent = 'no dose logged'; el.className = 'cd'; return; }
+      var next = last.ms + m.gap * 3600000;
+      var diff = next - Date.now();
+      if (diff > 0) {
+        el.textContent = 'next in ' + Math.ceil(diff / 60000) + ' min (' + hhmm(new Date(next)) + ')';
+        el.className = 'cd';
+      } else {
+        el.textContent = 'can be repeated now';
+        el.className = 'cd hot';
+      }
+    });
+    var ci = $('#crossInfo');
+    if (ci) {
+      var lastAny = medLastAny();
+      if (!lastAny) {
+        ci.innerHTML = 'To <b>switch ingredients</b>, wait 2–3 hours after the last dose of the other medicine.';
+      } else {
+        var okAt = lastAny.ms + 2 * 3600000;
+        var d = okAt - Date.now();
+        ci.innerHTML = d > 0
+          ? 'Last dose <b>' + lastAny.t + ' (' + esc(lastAny.n) + ')</b> · another ingredient is OK after <b>' + hhmm(new Date(okAt)) + '</b>'
+          : 'Last dose <b>' + lastAny.t + ' (' + esc(lastAny.n) + ')</b> · you can switch to the other ingredient now';
+      }
+    }
+  }
+
+  /* ---------------------------------------------------------------
+     TAB 4 — growth (WHO 0–24 months)
+  --------------------------------------------------------------- */
+  var GROWTH = {
+    male: {
+      w: {
+        p3: [2.5, 3.4, 4.3, 5.0, 5.6, 6.0, 6.4, 6.7, 6.9, 7.1, 7.4, 7.6, 7.8, 8.0, 8.2, 8.4, 8.5, 8.7, 8.9, 9.0, 9.2, 9.3, 9.5, 9.7, 9.8],
+        p50: [3.3, 4.5, 5.6, 6.4, 7.0, 7.5, 7.9, 8.3, 8.6, 8.9, 9.2, 9.4, 9.6, 9.9, 10.1, 10.3, 10.5, 10.7, 10.9, 11.1, 11.3, 11.5, 11.8, 12.0, 12.2],
+        p97: [4.3, 5.7, 7.0, 7.9, 8.6, 9.2, 9.7, 10.2, 10.5, 10.9, 11.2, 11.5, 11.8, 12.1, 12.4, 12.7, 13.0, 13.3, 13.5, 13.8, 14.1, 14.3, 14.6, 14.9, 15.2]
+      },
+      h: {
+        p3: [46.3, 51.1, 54.7, 57.6, 60.0, 61.9, 63.6, 65.1, 66.5, 67.7, 69.0, 70.2, 71.3, 72.4, 73.4, 74.4, 75.4, 76.3, 77.2, 78.1, 78.9, 79.7, 80.5, 81.3, 82.1],
+        p50: [49.9, 54.7, 58.4, 61.4, 63.9, 65.9, 67.6, 69.2, 70.6, 72.0, 73.3, 74.5, 75.7, 76.9, 78.0, 79.1, 80.2, 81.2, 82.3, 83.2, 84.2, 85.1, 86.0, 86.9, 87.8],
+        p97: [53.4, 58.4, 62.2, 65.3, 67.8, 69.9, 71.6, 73.2, 74.7, 76.2, 77.6, 78.9, 80.2, 81.5, 82.7, 83.9, 85.1, 86.2, 87.3, 88.4, 89.5, 90.6, 91.6, 92.6, 93.6]
+      }
+    },
+    female: {
+      w: {
+        p3: [2.4, 3.2, 3.9, 4.5, 5.0, 5.4, 5.7, 6.0, 6.3, 6.5, 6.7, 6.9, 7.0, 7.2, 7.4, 7.6, 7.7, 7.9, 8.1, 8.2, 8.4, 8.6, 8.7, 8.9, 9.0],
+        p50: [3.2, 4.2, 5.1, 5.8, 6.4, 6.9, 7.3, 7.6, 7.9, 8.2, 8.5, 8.7, 8.9, 9.2, 9.4, 9.6, 9.8, 10.0, 10.2, 10.4, 10.6, 10.9, 11.1, 11.3, 11.5],
+        p97: [4.2, 5.4, 6.6, 7.5, 8.2, 8.8, 9.3, 9.8, 10.2, 10.5, 10.9, 11.2, 11.5, 11.8, 12.1, 12.4, 12.6, 12.9, 13.2, 13.5, 13.7, 14.0, 14.3, 14.5, 14.8]
+      },
+      h: {
+        p3: [45.6, 50.0, 53.2, 55.8, 58.0, 59.9, 61.5, 62.9, 64.3, 65.6, 66.8, 68.0, 69.2, 70.3, 71.3, 72.4, 73.3, 74.3, 75.2, 76.2, 77.0, 77.9, 78.7, 79.6, 80.3],
+        p50: [49.1, 53.7, 57.1, 59.8, 62.1, 64.0, 65.7, 67.3, 68.7, 70.1, 71.5, 72.8, 74.0, 75.2, 76.4, 77.5, 78.6, 79.7, 80.7, 81.7, 82.7, 83.7, 84.6, 85.5, 86.4],
+        p97: [52.7, 57.4, 60.9, 63.8, 66.2, 68.2, 70.0, 71.6, 73.2, 74.7, 76.1, 77.5, 78.9, 80.2, 81.4, 82.7, 83.8, 85.0, 86.1, 87.2, 88.3, 89.3, 90.3, 91.2, 92.2]
+      }
+    }
+  };
+
+  function interp(arr, ageM) {
+    var a = Math.max(0, Math.min(24, ageM));
+    var i = Math.floor(a), f = a - i;
+    if (i >= 24) return arr[24];
+    return arr[i] + (arr[i + 1] - arr[i]) * f;
+  }
+  function erf(x) {
+    var s = x < 0 ? -1 : 1; x = Math.abs(x);
+    var t = 1 / (1 + 0.3275911 * x);
+    var y = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-x * x);
+    return s * y;
+  }
+  function percentileOf(v, p3, p50, p97) {
+    var z;
+    if (v <= p50) z = -1.8808 * (p50 - v) / Math.max(1e-6, p50 - p3);
+    else z = 1.8808 * (v - p50) / Math.max(1e-6, p97 - p50);
+    if (z > 3) z = 3; if (z < -3) z = -3;
+    return 50 * (1 + erf(z / Math.SQRT2));
+  }
+  function zoneText(p) {
+    if (p < 3) return 'below the 3rd percentile (small for age)';
+    if (p < 25) return '3rd–25th percentile (on the smaller side)';
+    if (p < 50) return '25th–50th percentile';
+    if (p < 75) return '50th–75th percentile (around average)';
+    if (p < 97) return '75th–97th percentile (on the larger side)';
+    return 'above the 97th percentile (large for age)';
+  }
+
+  function growthLogs() { return LS.json('growth_logs', []); }
+  function saveGrowthLogs(a) { LS.setJson('growth_logs', a); }
+
+  function renderGrowth() {
+    var a = ageInfo();
+    $('#growSex').textContent = (S.sex === 'female' ? 'Girl' : 'Boy') + ' · ' + (a.ok ? a.months + ' months old' : 'birthday needed');
+    var g = GROWTH[S.sex] || GROWTH.male;
+    var am = a.ok ? Math.max(0, Math.min(24, a.mf)) : 0;
+    var rows = [];
+    if (S.weight > 0) {
+      var w3 = interp(g.w.p3, am), w50 = interp(g.w.p50, am), w97 = interp(g.w.p97, am);
+      var pw = percentileOf(S.weight, w3, w50, w97);
+      rows.push('<div class="grow-line"><span class="k">Weight</span><span class="v">' + wtShort(S.weight) + '</span>' +
+        '<span class="p">' + zoneText(pw) + '<br>about the ' + Math.round(pw) + 'th · 50th is ' + wtShort(w50) + '</span></div>');
+    }
+    if (S.height > 0) {
+      var h3 = interp(g.h.p3, am), h50 = interp(g.h.p50, am), h97 = interp(g.h.p97, am);
+      var ph = percentileOf(S.height, h3, h50, h97);
+      rows.push('<div class="grow-line"><span class="k">Height</span><span class="v">' + htShort(S.height) + '</span>' +
+        '<span class="p">' + zoneText(ph) + '<br>about the ' + Math.round(ph) + 'th · 50th is ' + htShort(h50) + '</span></div>');
+    }
+    if (!a.ok) rows.push('<div class="note">Add the date of birth and the percentile is calculated for your baby\'s age.</div>');
+    $('#growRes').innerHTML = rows.join('');
+
+    var arr = growthLogs().slice().sort(function (x, y) { return x.age - y.age; });
+    if (!arr.length) {
+      $('#growLogs').innerHTML = '<div class="empty">Add a weight or height and a dot lands on the curve.</div>';
+    } else {
+      $('#growLogs').innerHTML = arr.map(function (x) {
+        var key = x.d + '|' + x.age;
+        return '<div class="log"><span class="lt">' + esc(x.d) + '</span>' +
+          '<span class="lm">' + (x.w > 0 ? wtShort(x.w) : '—') + ' · ' + (x.h > 0 ? htShort(x.h) : '—') +
+          ' <span>' + num(x.age, 1) + ' mo</span></span>' +
+          '<button class="del" data-del-grow="' + esc(key) + '" aria-label="delete">✕</button></div>';
+      }).join('');
+    }
+    drawChart();
+  }
+
+  function renderGrowMode() {
+    var M = [{ id: 'w', t: 'Weight' }, { id: 'h', t: 'Height' }];
+    $('#growModeChips').innerHTML = M.map(function (m) {
+      return '<button class="chip sm' + (m.id === S.growMode ? ' on' : '') + '" data-gm="' + m.id + '">' + m.t + '</button>';
+    }).join('');
+  }
+
+  function scaled(arr, factor) {
+    return arr.map(function (v) { return v * factor; });
+  }
+
+  function drawChart() {
+    var svg = $('#growChart');
+    if (!svg) return;
+    var mode = S.growMode === 'h' ? 'h' : 'w';
+    var g = GROWTH[S.sex] || GROWTH.male;
+    var d0 = g[mode];
+    var factor = mode === 'w' ? (isUs() ? kgToLb(1) : 1) : (isUs() ? cmToIn(1) : 1);
+    var d = { p3: scaled(d0.p3, factor), p50: scaled(d0.p50, factor), p97: scaled(d0.p97, factor) };
+    var vbW = 340, vbH = 190, L = 36, R = 10, T = 12, B = 26;
+    var all = d.p3.concat(d.p97);
+    var mn = Math.min.apply(null, all), mx = Math.max.apply(null, all);
+    if (mode === 'h') {
+      var step = isUs() ? 2 : 5;
+      mn = Math.floor(mn / step) * step - step; mx = Math.ceil(mx / step) * step + step;
+    } else {
+      mn = Math.floor(mn) - 1; mx = Math.ceil(mx) + 1;
+    }
+    var X = function (age) { return L + (age / 24) * (vbW - L - R); };
+    var Y = function (v) { return T + (1 - (v - mn) / (mx - mn)) * (vbH - T - B); };
+    var line = function (arr) {
+      return arr.map(function (v, i) { return (i ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(v).toFixed(1); }).join(' ');
+    };
+    var top = d.p97.length - 1;
+    var band = line(d.p3) + ' ' + d.p97.map(function (v, i) { return 'L' + X(top - i).toFixed(1) + ' ' + Y(d.p97[top - i]).toFixed(1); }).join(' ') + ' Z';
+
+    var s = '';
+    for (var k = 0; k <= 4; k++) {
+      var vv = mn + (mx - mn) * k / 4;
+      var yy = Y(vv);
+      s += '<line x1="' + L + '" y1="' + yy.toFixed(1) + '" x2="' + (vbW - R) + '" y2="' + yy.toFixed(1) + '" stroke="var(--line)" stroke-width="0.8"/>';
+      s += '<text x="' + (L - 5) + '" y="' + (yy + 3).toFixed(1) + '" text-anchor="end" font-size="7.5" fill="var(--ink-3)" font-family="monospace">' + (mode === 'h' ? Math.round(vv) : num(vv, 1)) + '</text>';
+    }
+    s += '<path d="' + band + '" fill="var(--sage-soft)" opacity="0.85"/>';
+    s += '<path d="' + line(d.p50) + '" fill="none" stroke="var(--sage)" stroke-width="1.6" stroke-linejoin="round"/>';
+    s += '<path d="' + line(d.p3) + '" fill="none" stroke="var(--sage)" stroke-width="0.7" stroke-dasharray="3 3" opacity="0.55"/>';
+    s += '<path d="' + line(d.p97) + '" fill="none" stroke="var(--sage)" stroke-width="0.7" stroke-dasharray="3 3" opacity="0.55"/>';
+
+    [0, 6, 12, 18, 24].forEach(function (m) {
+      s += '<text x="' + X(m).toFixed(1) + '" y="' + (vbH - 10) + '" text-anchor="middle" font-size="7.5" fill="var(--ink-3)" font-family="monospace">' + m + '</text>';
+    });
+    s += '<text x="' + ((vbW - R + L) / 2).toFixed(1) + '" y="' + (vbH - 1) + '" text-anchor="middle" font-size="7" fill="var(--ink-3)">months</text>';
+    s += '<text x="6" y="9" font-size="7" fill="var(--ink-3)">' + (mode === 'w' ? (isUs() ? 'lb' : 'kg') : (isUs() ? 'in' : 'cm')) + '</text>';
+
+    var Yv = function (v) { return Y(v * factor); };
+    var pts = growthLogs().filter(function (x) { return mode === 'w' ? x.w > 0 : x.h > 0; })
+      .sort(function (a, b) { return a.age - b.age; });
+    if (pts.length) {
+      var pp = pts.map(function (p) { return X(Math.min(24, p.age)).toFixed(1) + ' ' + Yv(mode === 'w' ? p.w : p.h).toFixed(1); });
+      if (pp.length > 1) s += '<polyline points="' + pp.join(' ') + '" fill="none" stroke="var(--apricot)" stroke-width="1.6" stroke-linejoin="round"/>';
+      pts.forEach(function (p) {
+        s += '<circle cx="' + X(Math.min(24, p.age)).toFixed(1) + '" cy="' + Yv(mode === 'w' ? p.w : p.h).toFixed(1) + '" r="3" fill="var(--apricot)" stroke="var(--card)" stroke-width="1.5"/>';
+      });
+    }
+    var a = ageInfo();
+    var cur = mode === 'w' ? S.weight : S.height;
+    if (a.ok && cur > 0) {
+      var cx = X(Math.max(0, Math.min(24, a.mf))), cy = Yv(cur);
+      s += '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="6" fill="none" stroke="var(--apricot)" stroke-width="1.4" opacity="0.8"/>';
+      s += '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="2.6" fill="var(--apricot)"/>';
+    }
+    if (a.ok) {
+      var nx = X(Math.max(0, Math.min(24, a.mf)));
+      s += '<line x1="' + nx.toFixed(1) + '" y1="' + T + '" x2="' + nx.toFixed(1) + '" y2="' + (vbH - B) + '" stroke="var(--ink-3)" stroke-width="0.6" stroke-dasharray="1 4" opacity="0.6"/>';
+    }
+    svg.innerHTML = s;
+  }
+
+  /* ---- vaccines: CDC 0–24 months + WHO routine immunisation ---- */
+  var VACS = [
+    { g: 'At birth', items: [
+      { id: 'hepb1', n: 'Hepatitis B #1', w: 'within 24 h' },
+      { id: 'bcg', n: 'BCG (TB) — where the national schedule gives it', w: 'at birth' }
+    ] },
+    { g: '1–2 months', items: [
+      { id: 'hepb2', n: 'Hepatitis B #2', w: '1–2 months' }
+    ] },
+    { g: '2 months', items: [
+      { id: 'dtap1', n: 'DTaP #1 (diphtheria, tetanus, pertussis)', w: '2 months' },
+      { id: 'ipv1', n: 'Polio (IPV) #1', w: '2 months' },
+      { id: 'hib1', n: 'Hib #1', w: '2 months' },
+      { id: 'pcv1', n: 'Pneumococcal (PCV) #1', w: '2 months' },
+      { id: 'rota1', n: 'Rotavirus #1', w: '2 months' }
+    ] },
+    { g: '4 months', items: [
+      { id: 'dtap2', n: 'DTaP #2', w: '4 months' },
+      { id: 'ipv2', n: 'Polio (IPV) #2', w: '4 months' },
+      { id: 'hib2', n: 'Hib #2', w: '4 months' },
+      { id: 'pcv2', n: 'Pneumococcal #2', w: '4 months' },
+      { id: 'rota2', n: 'Rotavirus #2', w: '4 months' }
+    ] },
+    { g: '6 months', items: [
+      { id: 'dtap3', n: 'DTaP #3', w: '6 months' },
+      { id: 'hib3', n: 'Hib #3 (if the brand needs it)', w: '6 months' },
+      { id: 'pcv3', n: 'Pneumococcal #3', w: '6 months' },
+      { id: 'rota3', n: 'Rotavirus #3 (3-dose brands only)', w: '6 months' },
+      { id: 'flu1', n: 'Influenza #1 (then a 2nd dose 4 weeks later)', w: 'from 6 months' }
+    ] },
+    { g: '12–15 months', items: [
+      { id: 'mmr1', n: 'MMR #1 (measles, mumps, rubella)', w: '12–15 months' },
+      { id: 'var1', n: 'Varicella (chickenpox) #1', w: '12–15 months' },
+      { id: 'pcv4', n: 'Pneumococcal #4', w: '12–15 months' },
+      { id: 'hib4', n: 'Hib #4', w: '12–15 months' },
+      { id: 'hepa1', n: 'Hepatitis A #1', w: '12–23 months' }
+    ] },
+    { g: '15–18 months', items: [
+      { id: 'dtap4', n: 'DTaP #4', w: '15–18 months' }
+    ] },
+    { g: '18–24 months', items: [
+      { id: 'hepa2', n: 'Hepatitis A #2 (6+ months after #1)', w: '18–24 months' },
+      { id: 'flu2', n: 'Influenza — every season', w: 'yearly' }
+    ] },
+    { g: 'Health checks', items: [
+      { id: 'chk1', n: 'Newborn exam and weight check', w: '0–1 month' },
+      { id: 'chk2', n: 'Well-baby visit', w: '2 months' },
+      { id: 'chk3', n: 'Well-baby visit', w: '4 months' },
+      { id: 'chk4', n: 'Well-baby visit', w: '6 months' },
+      { id: 'chk5', n: 'Well-baby visit', w: '9 months' },
+      { id: 'chk6', n: 'Well-baby visit + blood lead test', w: '12 months' },
+      { id: 'chk7', n: 'Well-baby visit, autism screen', w: '18 months' },
+      { id: 'chk8', n: 'Well-baby visit', w: '24 months' }
+    ] }
+  ];
+
+  function renderVacs() {
+    var total = 0, done = 0;
+    var html = VACS.map(function (grp) {
+      var inner = grp.items.map(function (it) {
+        total++;
+        var on = LS.get('vac:' + it.id, '0') === '1';
+        if (on) done++;
+        return '<button class="check-row' + (on ? ' done' : '') + '" data-vac="' + it.id + '">' +
+          '<span class="bx">✓</span><span class="lbl">' + esc(it.n) + '</span><span class="when">' + esc(it.w) + '</span></button>';
+      }).join('');
+      return '<div class="group-title">' + esc(grp.g) + '<span>' + grp.items.length + '</span></div>' + inner;
+    }).join('');
+    $('#vacList').innerHTML = html;
+    $('#vacProg').textContent = done + ' / ' + total;
+    $('#vacBar').firstElementChild.style.width = (total ? done / total * 100 : 0) + '%';
+  }
+
+  /* ---------------------------------------------------------------
+     TAB 5 — solids & milestones
+  --------------------------------------------------------------- */
+  var STAGE_GUIDE = [
+    { n: 'Stage 1', m: 'around 6 months', food: 'Smooth purée', ratio: 'thin, drips off the spoon', freq: '1 meal a day', amt: '1–2 tbsp, then up to 4', tip: 'Iron matters first: iron-fortified cereal, puréed meat, beans or lentils. One new food every 3–5 days.' },
+    { n: 'Stage 2', m: '7–8 months', food: 'Mashed, thicker', ratio: 'lumps you can squash with a fork', freq: '2 meals a day', amt: '2–4 tbsp a meal', tip: 'Add texture and a protein at every meal. Offer a cup with water at meals from 6 months.' },
+    { n: 'Stage 3', m: '9–11 months', food: 'Chopped, soft finger food', ratio: 'pea-sized pieces', freq: '3 meals + 1–2 snacks', amt: 'about ¼–½ cup a meal', tip: 'Let your baby self-feed — grasp and the pincer grip are the point. No honey, no whole nuts, no popcorn.' },
+    { n: 'Stage 4', m: '12 months+', food: 'Family food', ratio: 'soft, cut small, little salt', freq: '3 meals + 2 snacks', amt: 'about ¾–1 cup a meal', tip: 'Whole cow\'s milk is fine from 12 months, up to about 16–24 fl oz a day. Keep added salt and sugar low for the whole family.' }
+  ];
+
+  var FOODS = [
+    { id: 'egg', e: '🥚', n: 'Egg (well cooked)' },
+    { id: 'milk', e: '🥛', n: 'Cow\'s milk, yogurt, cheese' },
+    { id: 'peanut', e: '🥜', n: 'Peanut (smooth butter, thinned)' },
+    { id: 'treenut', e: '🌰', n: 'Tree nuts (smooth butter only)' },
+    { id: 'wheat', e: '🌾', n: 'Wheat (cereal, toast)' },
+    { id: 'soy', e: '🫘', n: 'Soy (tofu, soy yogurt)' },
+    { id: 'fish', e: '🐟', n: 'Fish (salmon, low-mercury)' },
+    { id: 'shell', e: '🦐', n: 'Shellfish (shrimp, well cooked)' },
+    { id: 'sesame', e: '🫓', n: 'Sesame (tahini, thinned)' }
+  ];
+  var FOOD_STATE = ['Not tried', 'No reaction', 'Reaction'];
+
+  function renderFoodStages() {
+    $('#stageChips').innerHTML = STAGE_GUIDE.map(function (s, i) {
+      return '<button class="chip' + (i === S.foodStage ? ' on' : '') + '" data-stage="' + i + '">' + s.n + '</button>';
+    }).join('');
+    var s = STAGE_GUIDE[S.foodStage] || STAGE_GUIDE[0];
+    $('#foodStageHint').textContent = s.m;
+    $('#stageInfo').innerHTML =
+      '<div class="mg"><div class="k">Texture</div><div class="v" style="font-size:12.5px">' + esc(s.food) + '</div></div>' +
+      '<div class="mg"><div class="k">Consistency</div><div class="v" style="font-size:12.5px">' + esc(s.ratio) + '</div></div>' +
+      '<div class="mg"><div class="k">Meals a day</div><div class="v" style="font-size:12.5px">' + esc(s.freq) + '</div></div>' +
+      '<div class="mg"><div class="k">Amount</div><div class="v" style="font-size:12.5px">' + esc(s.amt) + '</div></div>';
+    $('#stageTip').innerHTML = '<b>' + esc(s.n) + ' · ' + esc(s.m) + '</b> — ' + esc(s.tip);
+  }
+
+  function renderFoods() {
+    var done = 0, warn = 0;
+    $('#foodList').innerHTML = FOODS.map(function (f) {
+      var st = parseInt(LS.get('food:' + f.id, '0'), 10) || 0;
+      if (st === 1) done++;
+      if (st === 2) warn++;
+      var cls = st === 1 ? ' ok' : (st === 2 ? ' warn' : '');
+      return '<button class="food' + cls + '" data-food="' + f.id + '"><span class="emo">' + f.e + '</span>' +
+        '<span class="fn">' + esc(f.n) + '</span><span class="st">' + FOOD_STATE[st] + '</span></button>';
+    }).join('');
+    $('#foodProg').textContent = 'safe ' + done + ' · reaction ' + warn;
+  }
+
+  var MILESTONES = [
+    { a: '1 month', items: ['Looks at your face and follows it briefly', 'Startles at a loud sound', 'Lifts the head a little when on the tummy', 'Brings hands to the mouth'] },
+    { a: '2 months', items: ['Social smile — smiles back at you', 'Coos and makes sounds other than crying', 'Follows a toy with the eyes across the midline', 'Holds the head up briefly on the tummy'] },
+    { a: '4 months', items: ['Laughs out loud', 'Reaches for and swipes at toys', 'Holds the head steady without support', 'Rolls from tummy to back', 'Brings hands and toys to the mouth'] },
+    { a: '6 months', items: ['Sits with support (hands forward)', 'Babbles — strings of consonants', 'Turns to a voice or a sound', 'Reaches and grabs with the whole hand', 'Shows readiness for solids'] },
+    { a: '9 months', items: ['Sits without support', 'Crawls, or moves by scooting', 'Picks small pieces up with the thumb and finger', 'Knows familiar faces — may be wary of strangers', 'Looks for a toy you hide'] },
+    { a: '12 months', items: ['Pulls to stand and cruises along furniture', 'Says a first word such as mama or dada', 'Points to ask for something', 'Waves bye-bye', 'Picks up a small piece with pincer grip'] },
+    { a: '15 months', items: ['Walks on their own', 'Stacks two blocks', 'Says 3 or more words', 'Follows a simple instruction without a gesture', 'Looks at a picture you name'] },
+    { a: '18 months', items: ['Walks well, starts to run', 'Says 10 or more words', 'Scribbles with a crayon', 'Points to show you something', 'Drinks from a cup and uses a spoon (messily)'] },
+    { a: '24 months', items: ['Runs and kicks a ball', 'Says about 50 words and puts 2 words together', 'Follows a two-step instruction', 'Turns a page of a book', 'Plays beside other children'] }
+  ];
+
+  function renderMilestones() {
+    $('#msChips').innerHTML = MILESTONES.map(function (m, i) {
+      return '<button class="chip sm' + (i === S.msAge ? ' on' : '') + '" data-ms="' + i + '">' + esc(m.a) + '</button>';
+    }).join('');
+    var m = MILESTONES[S.msAge] || MILESTONES[0];
+    $('#msHint').textContent = m.a;
+    $('#msList').innerHTML = m.items.map(function (t) { return '<div class="ms-item">' + esc(t) + '</div>'; }).join('');
+  }
+
+  /* ---------------------------------------------------------------
+     TAB 6 — sound
+  --------------------------------------------------------------- */
+  var SOUNDS = [
+    { id: 'white', e: '🌧️', n: 'White noise', d: 'flat hiss' },
+    { id: 'rain', e: '🌿', n: 'Rain', d: 'pink noise' },
+    { id: 'heart', e: '💓', n: 'Heartbeat', d: 'womb 2-beat' },
+    { id: 'lullaby', e: '🎶', n: 'Music box', d: 'Brahms lullaby' }
+  ];
+  var ac = null, master = null, playing = null, nodes = [], timers = [];
+  var offTimer = null, offEnd = 0;
+
+  function audioCtor() { return window.AudioContext || window.webkitAudioContext; }
+
+  function ensureAudio() {
+    var C = audioCtor();
+    if (!C) return null;
+    if (!ac) {
+      ac = new C();
+      master = ac.createGain();
+      master.gain.value = (S.vol / 100) * 0.5;
+      master.connect(ac.destination);
+    }
+    if (ac.state === 'suspended') ac.resume();
+    return ac;
+  }
+
+  function noiseBuffer(sec) {
+    var len = Math.floor(ac.sampleRate * sec);
+    var buf = ac.createBuffer(1, len, ac.sampleRate);
+    var d = buf.getChannelData(0);
+    for (var i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+    return buf;
+  }
+
+  function stopSound() {
+    nodes.forEach(function (n) { try { if (n.stop) n.stop(); if (n.disconnect) n.disconnect(); } catch (e) { } });
+    nodes = [];
+    timers.forEach(function (t) { clearInterval(t); clearTimeout(t); });
+    timers = [];
+    playing = null;
+    $$('.snd').forEach(function (b) { b.classList.remove('on'); });
+    $('#sndState').textContent = 'off';
+  }
+
+  function clearAutoOff() {
+    if (offTimer) { clearInterval(offTimer); offTimer = null; }
+    offEnd = 0;
+    $('#sndCountdown').textContent = '';
+  }
+
+  function startSound(kind) {
+    if (!audioCtor()) { toast('This device cannot play generated sound'); return; }
+    if (!ensureAudio()) return;
+    stopSound();
+    playing = kind;
+
+    if (kind === 'white' || kind === 'rain') {
+      var src = ac.createBufferSource();
+      src.buffer = noiseBuffer(2.5);
+      src.loop = true;
+      var g = ac.createGain();
+      if (kind === 'white') {
+        g.gain.value = 0.22;
+        src.connect(g).connect(master);
+      } else {
+        var lp = ac.createBiquadFilter();
+        lp.type = 'lowpass'; lp.frequency.value = 900; lp.Q.value = 0.6;
+        var hp = ac.createBiquadFilter();
+        hp.type = 'highpass'; hp.frequency.value = 120;
+        g.gain.value = 0.5;
+        src.connect(hp).connect(lp).connect(g).connect(master);
+        nodes.push(hp, lp);
+      }
+      src.start();
+      nodes.push(src, g);
+    } else if (kind === 'heart') {
+      var beat = function () {
+        if (!ac) return;
+        [0, 0.24].forEach(function (off, i) {
+          var o = ac.createOscillator(), gg = ac.createGain();
+          o.type = 'sine';
+          o.frequency.setValueAtTime(i ? 44 : 54, ac.currentTime + off);
+          o.frequency.exponentialRampToValueAtTime(i ? 34 : 42, ac.currentTime + off + 0.14);
+          gg.gain.setValueAtTime(0.0001, ac.currentTime + off);
+          gg.gain.linearRampToValueAtTime(i ? 0.45 : 0.85, ac.currentTime + off + 0.03);
+          gg.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + off + 0.19);
+          o.connect(gg).connect(master);
+          o.start(ac.currentTime + off);
+          o.stop(ac.currentTime + off + 0.22);
+        });
+      };
+      beat();
+      timers.push(setInterval(beat, 1050));
+    } else if (kind === 'lullaby') {
+      var seq = [
+        [523.25, 0.5], [523.25, 0.5], [659.25, 0.9], [523.25, 0.5], [523.25, 0.5], [659.25, 0.9],
+        [523.25, 0.5], [659.25, 0.5], [783.99, 0.9], [698.46, 1.2],
+        [587.33, 0.5], [587.33, 0.5], [698.46, 0.9], [587.33, 0.5], [523.25, 0.5], [493.88, 0.9],
+        [523.25, 0.5], [587.33, 0.5], [523.25, 0.9], [392.0, 1.6]
+      ];
+      var loop = function () {
+        if (!ac) return;
+        var when = ac.currentTime + 0.05;
+        seq.forEach(function (nt) {
+          var o = ac.createOscillator(), g2 = ac.createGain();
+          o.type = 'sine';
+          o.frequency.value = nt[0];
+          var o2 = ac.createOscillator(), g3 = ac.createGain();
+          o2.type = 'sine'; o2.frequency.value = nt[0] * 2;
+          g3.gain.value = 0.12;
+          g2.gain.setValueAtTime(0.0001, when);
+          g2.gain.linearRampToValueAtTime(0.32, when + 0.03);
+          g2.gain.exponentialRampToValueAtTime(0.0001, when + nt[1] * 0.95);
+          o.connect(g2).connect(master);
+          o2.connect(g3).connect(g2);
+          o.start(when); o.stop(when + nt[1]);
+          o2.start(when); o2.stop(when + nt[1]);
+          when += nt[1];
+        });
+      };
+      loop();
+      timers.push(setInterval(loop, 15500));
+    }
+
+    $$('.snd').forEach(function (b) { b.classList.toggle('on', b.dataset.snd === kind); });
+    var s = SOUNDS.filter(function (x) { return x.id === kind; })[0];
+    $('#sndState').textContent = s.n + ' playing';
+    if (S.timerMin > 0) startAutoOff(S.timerMin);
+  }
+
+  function startAutoOff(min) {
+    clearAutoOff();
+    offEnd = Date.now() + min * 60000;
+    offTimer = setInterval(function () {
+      var left = offEnd - Date.now();
+      if (left <= 0) {
+        clearAutoOff();
+        stopSound();
+        toast('Auto stop — sound off');
+        return;
+      }
+      var m = Math.floor(left / 60000), s = Math.floor((left % 60000) / 1000);
+      $('#sndCountdown').textContent = 'auto stop in ' + m + ':' + pad2(s);
+    }, 500);
+    $('#sndCountdown').textContent = 'auto stop in ' + Math.floor(min) + ':00';
+  }
+
+  function renderSounds() {
+    var has = !!audioCtor();
+    $('#soundGrid').innerHTML = SOUNDS.map(function (s) {
+      return '<button class="snd' + (playing === s.id ? ' on' : '') + '" data-snd="' + s.id + '">' +
+        '<span class="se">' + s.e + '</span><span class="sn">' + s.n + '</span><span class="sd">' + s.d + '</span></button>';
+    }).join('');
+    var T = [{ v: 0, n: 'Continuous' }, { v: 15, n: '15 min' }, { v: 30, n: '30 min' }, { v: 60, n: '60 min' }];
+    $('#timerChips').innerHTML = T.map(function (t) {
+      return '<button class="chip sm' + (String(t.v) === String(S.timerMin) ? ' on' : '') + '" data-timer="' + t.v + '">' + t.n + '</button>';
+    }).join('');
+    $('#volRange').value = S.vol;
+    $('#volVal').textContent = S.vol;
+    if (!has) {
+      $('#sndNote').innerHTML = '<b>This browser cannot generate sound.</b> Open the page in another browser or device.';
+      $$('.snd').forEach(function (b) { b.style.opacity = '.55'; });
+    }
+  }
+
+  /* ---------------------------------------------------------------
+     feed alert — the page itself rings while it stays open
+  --------------------------------------------------------------- */
+  var alarmOn = LS.get('feed_alarm', '0') === '1';
+  var alarmRangFor = LS.get('feed_alarm_rang', '');
+  var alarmNodes = [];
+
+  function renderAlarmLink() {
+    var btn = $('#alarmLink');
+    if (!btn) return;
+    btn.classList.toggle('on', alarmOn);
+    btn.setAttribute('aria-pressed', alarmOn ? 'true' : 'false');
+    var nx = nextFeedTime();
+    if (!alarmOn) btn.textContent = '🔔 Turn on feed alert';
+    else if (nx) btn.textContent = '🔔 Alert on · rings at ' + hhmm(nx);
+    else btn.textContent = '🔔 Alert on · rings after your next feed';
+  }
+
+  function alarmChime() {
+    if (!ensureAudio()) return false;
+    var notes = [659.25, 880.0, 1174.66];
+    [0, 1.05].forEach(function (rep) {
+      notes.forEach(function (f, i) {
+        var t = ac.currentTime + 0.06 + rep + i * 0.2;
+        var o = ac.createOscillator(), g = ac.createGain();
+        o.type = 'sine';
+        o.frequency.value = f;
+        g.gain.setValueAtTime(0.0001, t);
+        g.gain.linearRampToValueAtTime(0.3, t + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + 0.6);
+        o.connect(g).connect(master);
+        o.start(t);
+        o.stop(t + 0.65);
+        alarmNodes.push(o, g);
+      });
+    });
+    setTimeout(function () { alarmNodes = []; }, 3000);
+    return true;
+  }
+
+  function primeAudio() { if (alarmOn) ensureAudio(); }
+  document.addEventListener('pointerdown', primeAudio, { once: true });
+  document.addEventListener('keydown', primeAudio, { once: true });
+
+  function checkFeedAlarm(nx) {
+    if (!alarmOn || !nx) return;
+    if (Date.now() < nx.getTime()) return;
+    var key = S.lastFeed || '';
+    if (alarmRangFor === key) return;
+    alarmRangFor = key;
+    LS.set('feed_alarm_rang', key);
+
+    var el = $('#feedTimer');
+    if (el) {
+      el.classList.add('ring');
+      setTimeout(function () { el.classList.remove('ring'); }, 6000);
+    }
+    var sounded = alarmChime();
+    toast('🍼 Time to feed · ' + hhmm(nx) + (sounded ? '' : ' (the browser blocked the sound)'));
+    if (typeof window.Notification !== 'undefined' && window.Notification.permission === 'granted') {
+      try {
+        new window.Notification('🍼 Time to feed', { body: hhmm(nx) + ' · ' + S.interval + ' h after the last feed', tag: 'baby-care-en-feed' });
+      } catch (e) { }
+    }
+  }
+
+  /* ---------------------------------------------------------------
+     render all
+  --------------------------------------------------------------- */
+  function syncFeedInput() {
+    $('#mlInput').value = toDisplayVol(S.ml);
+    $('#mlInput').step = isUs() ? '0.5' : '10';
+    $('#mlInput').min = isUs() ? '0' : '0';
+    $('#mlInput').max = isUs() ? '14' : '400';
+    $('#mlAlt').textContent = isUs() ? S.ml + ' ml' : num(mlToOz(S.ml), 1) + ' fl oz';
+  }
+
+  function renderFeedSection() {
+    renderIntervalChips();
+    renderMonthChips();
+    renderMonthInfo();
+    renderFeedLogs();
+    renderFormula();
+    renderFormulaCalc();
+    syncFeedInput();
+  }
+
+  function applyUnits() {
+    $('#unitMetric').classList.toggle('on', !isUs());
+    $('#unitUs').classList.toggle('on', isUs());
+    $('#unitMetric').setAttribute('aria-pressed', isUs() ? 'false' : 'true');
+    $('#unitUs').setAttribute('aria-pressed', isUs() ? 'true' : 'false');
+    syncProfileInputs();
+    renderAll();
+  }
+
+  function renderAll() {
+    renderPill();
+    renderFeedSection();
+    renderStoolChips();
+    renderDiaperLogs();
+    renderDiaperStages();
+    renderDiaperList();
+    renderDiaperCalc();
+    renderTemp();
+    renderMeds();
+    renderGrowMode();
+    renderGrowth();
+    renderVacs();
+    renderFoodStages();
+    renderFoods();
+    renderMilestones();
+    renderSounds();
+    updateFeedTimer();
+  }
+
+  /* ---------------------------------------------------------------
+     events
+  --------------------------------------------------------------- */
+  function bind() {
+    $('#tabbar').addEventListener('click', function (e) {
+      var b = e.target.closest('.tbtn');
+      if (b) switchTab(b.dataset.tab);
+    });
+
+    $('#pill').addEventListener('click', function () {
+      var d = $('#drawer'), open = d.classList.toggle('open');
+      $('#pill').setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    ['#inBirth', '#inSex', '#inWeight', '#inHeight'].forEach(function (sel) {
+      $(sel).addEventListener('change', profileChanged);
+    });
+
+    /* units */
+    $('#unitMetric').addEventListener('click', function () {
+      S.units = 'metric'; LS.set('units', 'metric'); applyUnits();
+      toast('Metric · kg, ml, °C');
+    });
+    $('#unitUs').addEventListener('click', function () {
+      S.units = 'us'; LS.set('units', 'us'); applyUnits();
+      toast('US · lb, fl oz, °F');
+    });
+
+    /* ---- feeding */
+    $('#intervalChips').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-h]');
+      if (!b) return;
+      S.interval = parseFloat(b.dataset.h);
+      LS.set('feed_interval', String(S.interval));
+      renderIntervalChips();
+      updateFeedTimer();
+      toast('Interval set to ' + S.interval + ' hours');
+    });
+    $('#mlMinus').addEventListener('click', function () { stepMl(-1); });
+    $('#mlPlus').addEventListener('click', function () { stepMl(1); });
+    function stepMl(dir) {
+      var v = S.ml + dir * (isUs() ? ML_PER_OZ / 2 : 10);
+      setMl(v);
+    }
+    function setMl(ml) {
+      ml = Math.max(0, Math.min(400, ml));
+      S.ml = Math.round(ml);
+      LS.set('feed_ml', String(S.ml));
+      syncFeedInput();
+    }
+    $('#mlInput').addEventListener('change', function () {
+      var v = parseFloat(this.value);
+      if (!(v >= 0)) v = toDisplayVol(S.ml);
+      setMl(fromDisplayVol(v));
+    });
+    $('#alarmLink').addEventListener('click', function () {
+      alarmOn = !alarmOn;
+      LS.set('feed_alarm', alarmOn ? '1' : '0');
+      if (alarmOn) {
+        ensureAudio();
+        if (typeof window.Notification !== 'undefined' && window.Notification.permission === 'default') {
+          try { window.Notification.requestPermission(); } catch (e) { }
+        }
+        var nx = nextFeedTime();
+        toast(nx ? 'I will ring at ' + hhmm(nx) + ' 🔔 (while this page stays open)' : 'I will ring after your next feed 🔔');
+      } else {
+        toast('Feed alert off');
+      }
+      renderAlarmLink();
+      var n = nextFeedTime();
+      if (alarmOn && n) checkFeedAlarm(n);
+    });
+
+    $('#btnFed').addEventListener('click', function () {
+      var v = parseFloat($('#mlInput').value);
+      var ml = fromDisplayVol(v);
+      if (!(ml > 0)) { toast('Set the amount first'); return; }
+      setMl(ml);
+      doFeed(Date.now(), S.ml, false);
+    });
+    $('#btnManual').addEventListener('click', function () {
+      var v = $('#manualTime').value;
+      if (!v) { toast('Pick the time you fed'); return; }
+      var parts = v.split(':');
+      var d = new Date();
+      d.setHours(parseInt(parts[0], 10), parseInt(parts[1], 10), 0, 0);
+      if (d.getTime() > Date.now()) d.setDate(d.getDate() - 1);
+      doFeed(d.getTime(), 0, true);
+    });
+    $('#feedLogs').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-del-feed]');
+      if (!b) return;
+      logs.feed.splice(parseInt(b.dataset.delFeed, 10), 1);
+      saveLog('feed');
+      renderFeedLogs();
+      toast('Entry deleted');
+    });
+    $('#monthChips').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-mi]');
+      if (!b) return;
+      S.monthPick = parseInt(b.dataset.mi, 10);
+      LS.set('feed_month_pick', String(S.monthPick));
+      renderMonthChips(); renderMonthInfo();
+    });
+    $('#formulaFilters').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-ff]');
+      if (!b) return;
+      S.fFilter = b.dataset.ff; renderFormula();
+    });
+    ['#formulaPrice', '#formulaGram', '#formulaYield'].forEach(function (s) {
+      if (!$(s)) return;
+      $(s).addEventListener('input', renderFormulaCalc);
+    });
+
+    /* ---- diaper */
+    $('#stoolChips').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-stool]');
+      if (!b) return;
+      S.stool = b.dataset.stool;
+      LS.set('stool_pick', S.stool);
+      renderStoolChips();
+    });
+    $('#btnWet').addEventListener('click', function () {
+      logs.diaper.push({ ms: Date.now(), t: hhmm(new Date()), kind: 'wet' });
+      saveLog('diaper'); renderDiaperLogs();
+      toast('Wet diaper · ' + logs.diaper.filter(function (x) { return x.kind === 'wet'; }).length + ' today');
+    });
+    $('#btnPoop').addEventListener('click', function () {
+      logs.diaper.push({ ms: Date.now(), t: hhmm(new Date()), kind: 'poop', stool: S.stool });
+      saveLog('diaper'); renderDiaperLogs();
+      toast('Dirty diaper · ' + STOOL_LABEL[S.stool]);
+    });
+    $('#diaperLogs').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-del-diaper]');
+      if (!b) return;
+      logs.diaper.splice(parseInt(b.dataset.delDiaper, 10), 1);
+      saveLog('diaper'); renderDiaperLogs(); toast('Entry deleted');
+    });
+    $('#btnSleep').addEventListener('click', function () {
+      if (!sleepActive) {
+        sleepActive = new Date().toISOString();
+        LS.set('sleep_active_iso', sleepActive);
+        updateSleepTimer();
+        toast('Sleep started at ' + hhmm(new Date()));
+      } else {
+        var start = new Date(sleepActive);
+        var min = Math.max(1, Math.round((Date.now() - start.getTime()) / 60000));
+        logs.sleep.push({ ms: start.getTime(), from: hhmm(start), to: hhmm(new Date()), min: min });
+        sleepActive = '';
+        LS.set('sleep_active_iso', '');
+        saveLog('sleep');
+        updateSleepTimer(); renderSleepLogs();
+        toast(min + ' min of sleep logged 😴');
+      }
+    });
+    $('#sleepLogs').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-del-sleep]');
+      if (!b) return;
+      logs.sleep.splice(parseInt(b.dataset.delSleep, 10), 1);
+      saveLog('sleep'); renderSleepLogs(); toast('Entry deleted');
+    });
+    $('#diaperFilters').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-df]');
+      if (!b) return;
+      S.dFilter = b.dataset.df; renderDiaperList();
+    });
+    ['#diaperPrice', '#diaperCountIn'].forEach(function (s) {
+      $(s).addEventListener('input', renderDiaperCalc);
+    });
+
+    /* ---- temperature */
+    $('#tempMinus').addEventListener('click', function () { stepTemp(-1); });
+    $('#tempPlus').addEventListener('click', function () { stepTemp(1); });
+    function stepTemp(dir) {
+      var stepC = isUs() ? 0.1 * 5 / 9 : 0.1;
+      var v = S.tempC + dir * stepC;
+      v = Math.max(35, Math.min(42, Math.round(v * 100) / 100));
+      S.tempC = v;
+      LS.set('temp_last', String(v));
+      renderTemp();
+    }
+    $('#tempParts').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-part]');
+      if (!b) return;
+      S.tempPart = b.dataset.part;
+      LS.set('temp_part', S.tempPart);
+      renderTemp();
+    });
+    $('#btnTemp').addEventListener('click', function () {
+      logs.temp.push({ ms: Date.now(), t: hhmm(new Date()), v: S.tempC, part: S.tempPart });
+      saveLog('temp'); renderTemp();
+      toast(tp(S.tempC) + ' logged · ' + tempStatus(S.tempC).n);
+    });
+    $('#tempLogs').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-del-temp]');
+      if (!b) return;
+      logs.temp.splice(parseInt(b.dataset.delTemp, 10), 1);
+      saveLog('temp'); renderTemp(); toast('Entry deleted');
+    });
+    $('#medList').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-med]');
+      if (!b) return;
+      var m = MEDS.filter(function (x) { return x.id === b.dataset.med; })[0];
+      if (!m) return;
+      var ml = S.weight * ((m.mgPerKg[0] + m.mgPerKg[1]) / 2) / m.conc;
+      logs.med.push({ ms: Date.now(), t: hhmm(new Date()), id: m.id, n: m.n, ml: Math.round(ml * 10) / 10 });
+      saveLog('med'); updateMedCountdowns();
+      toast(m.n + ' ' + num(ml, 1) + ' ml logged');
+    });
+
+    /* ---- growth */
+    $('#growModeChips').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-gm]');
+      if (!b) return;
+      S.growMode = b.dataset.gm; renderGrowMode(); drawChart();
+    });
+    $('#btnGrow').addEventListener('click', function () {
+      var wv = parseFloat($('#growKg').value);
+      var hv = parseFloat($('#growCm').value);
+      var a = ageInfo();
+      if (!a.ok) { toast('Add the birthday first'); return; }
+      if (!(wv > 0) && !(hv > 0)) { toast('Enter a weight or a height'); return; }
+      var w = wv > 0 ? fromDisplayW(wv) : 0;
+      var h = hv > 0 ? fromDisplayH(hv) : 0;
+      var arr = growthLogs();
+      arr.push({ d: ymd(), age: Math.round(a.mf * 10) / 10, w: w > 0 ? w : 0, h: h > 0 ? h : 0 });
+      saveGrowthLogs(arr);
+      if (w > 0) S.weight = w;
+      if (h > 0) S.height = h;
+      LS.set('weight', String(S.weight));
+      LS.set('height', String(S.height));
+      $('#growKg').value = ''; $('#growCm').value = '';
+      renderPill(); syncProfileInputs(); renderGrowth(); renderDiaperStages(); renderMeds(); renderFeedSection();
+      toast('Measurement added 📈');
+    });
+    $('#growLogs').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-del-grow]');
+      if (!b) return;
+      var key = b.dataset.delGrow;
+      saveGrowthLogs(growthLogs().filter(function (x) { return (x.d + '|' + x.age) !== key; }));
+      renderGrowth(); toast('Entry deleted');
+    });
+    $('#vacList').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-vac]');
+      if (!b) return;
+      var k = 'vac:' + b.dataset.vac;
+      LS.set(k, LS.get(k, '0') === '1' ? '0' : '1');
+      renderVacs();
+    });
+
+    /* ---- solids & milestones */
+    $('#stageChips').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-stage]');
+      if (!b) return;
+      S.foodStage = parseInt(b.dataset.stage, 10);
+      LS.set('food_stage', String(S.foodStage));
+      renderFoodStages();
+    });
+    $('#foodList').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-food]');
+      if (!b) return;
+      var k = 'food:' + b.dataset.food;
+      var cur = parseInt(LS.get(k, '0'), 10) || 0;
+      var next = (cur + 1) % 3;
+      LS.set(k, String(next));
+      renderFoods();
+      toast('Set to ' + FOOD_STATE[next]);
+    });
+    $('#msChips').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-ms]');
+      if (!b) return;
+      S.msAge = parseInt(b.dataset.ms, 10);
+      LS.set('ms_age', String(S.msAge));
+      renderMilestones();
+    });
+
+    /* ---- sound */
+    $('#soundGrid').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-snd]');
+      if (!b) return;
+      if (playing === b.dataset.snd) { stopSound(); clearAutoOff(); return; }
+      startSound(b.dataset.snd);
+    });
+    $('#volRange').addEventListener('input', function () {
+      S.vol = parseInt(this.value, 10);
+      $('#volVal').textContent = S.vol;
+      LS.set('snd_vol', String(S.vol));
+      if (master) master.gain.value = (S.vol / 100) * 0.5;
+    });
+    $('#timerChips').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-timer]');
+      if (!b) return;
+      S.timerMin = parseInt(b.dataset.timer, 10);
+      LS.set('snd_timer', String(S.timerMin));
+      renderSounds();
+      if (playing) { if (S.timerMin > 0) startAutoOff(S.timerMin); else clearAutoOff(); }
+    });
+    $('#btnStop').addEventListener('click', function () {
+      stopSound(); clearAutoOff(); toast('Sound stopped');
+    });
+  }
+
+  function tick() {
+    var today = ymd();
+    if (today !== dayCache) {
+      dayCache = today;
+      logs = {
+        feed: LS.json(dayKey('feed_log'), []),
+        diaper: LS.json(dayKey('diaper_log'), []),
+        sleep: LS.json(dayKey('sleep_log'), []),
+        temp: LS.json(dayKey('temp_log'), []),
+        med: LS.json(dayKey('med_log'), [])
+      };
+      renderFeedLogs(); renderDiaperLogs(); renderSleepLogs(); renderTemp();
+    }
+    updateFeedTimer();
+    updateSleepTimer();
+    updateMedCountdowns();
+  }
+
+  /* ---------------------------------------------------------------
+     init
+  --------------------------------------------------------------- */
+  function init() {
+    buildTabs();
+    var tab = SS.get('active_tab', 'feed');
+    if (!TABS.some(function (t) { return t.id === tab; })) tab = 'feed';
+
+    $('#inBirth').value = S.birth;
+    $('#inSex').value = S.sex === 'female' ? 'female' : 'male';
+    S.lastFeedMl = parseInt(LS.get('last_feed_ml', '0'), 10) || 0;
+
+    var fp = LS.get('formulaPrice', ''); if (fp && $('#formulaPrice')) $('#formulaPrice').value = fp;
+    var fg = LS.get('formulaGram', ''); if (fg && $('#formulaGram')) $('#formulaGram').value = fg;
+    var dp = LS.get('diaperPrice', ''); if (dp) $('#diaperPrice').value = dp;
+    var dc = LS.get('diaperCountIn', ''); if (dc) $('#diaperCountIn').value = dc;
+
+    bind();
+    $$('.snd').forEach(function () { });
+    syncProfileInputs();
+    renderAll();
+    updateSleepTimer();
+
+    if (!S.birth) {
+      $('#drawer').classList.add('open');
+      $('#pill').setAttribute('aria-expanded', 'true');
+    }
+    switchTab(tab);
+    tick();
+    setInterval(tick, 1000);
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
+</body>
+</html>
