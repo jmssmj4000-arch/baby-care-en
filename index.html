@@ -362,7 +362,7 @@ main{max-width:980px;margin:0 auto;padding:14px 16px 8px;min-width:0;position:re
 .med-top{display:flex;align-items:center;gap:8px;min-width:0}
 .med-top h4{font-size:14px;flex:1;min-width:0}
 .med-top .dose{font-family:var(--mono);font-size:18px;font-weight:700;color:var(--apricot-d);flex:none;text-align:right}
-.med-top .dose small{display:block;font-size:10.5px;font-weight:600;color:var(--ink-3)}
+.med-top .dose small{display:block;font-size:10.5px;font-weight:600;color:var(--ink-3);max-width:168px;line-height:1.35}
 .med .meta{font-size:11px;color:var(--ink-3);margin-top:3px;line-height:1.5}
 .med .act{display:flex;align-items:center;gap:8px;margin-top:9px;min-width:0}
 .med .act .ghost{padding:7px 11px;font-size:12px}
@@ -1049,6 +1049,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
     $('#inWeight').value = num(toDisplayW(S.weight), 1);
     $('#inWeight').step = isUs() ? '0.2' : '0.1';
     $('#inHeight').value = num(toDisplayH(S.height), 1);
+    $('#inHeight').step = isUs() ? '0.2' : '0.1';
     $('#growKg').step = isUs() ? '0.2' : '0.1';
     $('#growCm').step = isUs() ? '0.2' : '0.1';
     $('#mlUnit').textContent = volUnit();
@@ -1513,7 +1514,8 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
       var lo = wKg * m.mgPerKg[0] / m.conc;
       var hi = hiMg / m.conc;
       var range = num(lo, 1) === num(hi, 1) ? num(lo, 1) : num(lo, 1) + '–' + num(hi, 1);
-      var small = m.isDrops ? m.conc + ' mg/ml · syringe' : 'top dose ≈ ' + num(hi / 5, 1) + ' tsp';
+      var small = m.isDrops ? m.conc + ' mg/ml · syringe' :
+        (m.conc * 5) + ' mg/5 ml · syringe (≈ ' + num(hi / 5, 1) + ' tsp)';
       return '<div class="med"><div class="med-top"><h4>' + esc(m.n) + '</h4>' +
         '<span class="dose">' + range + ' ml<small>' + esc(small) + '</small></span></div>' +
         '<div class="meta">' + metaLine + '</div>' +
@@ -2237,6 +2239,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
     renderFeedSection();
     renderStoolChips();
     renderDiaperLogs();
+    renderSleepLogs();
     renderDiaperStages();
     renderDiaperList();
     renderDiaperCalc();
@@ -2362,7 +2365,10 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
     });
     ['#formulaPrice', '#formulaGram', '#formulaYield'].forEach(function (s) {
       if (!$(s)) return;
-      $(s).addEventListener('input', renderFormulaCalc);
+      $(s).addEventListener('input', function () {
+        renderFormulaCalc();
+        LS.set(s.slice(1), this.value);
+      });
     });
 
     /* ---- diaper */
@@ -2418,7 +2424,11 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
       S.dFilter = b.dataset.df; renderDiaperList();
     });
     ['#diaperPrice', '#diaperCountIn'].forEach(function (s) {
-      $(s).addEventListener('input', renderDiaperCalc);
+      if (!$(s)) return;
+      $(s).addEventListener('input', function () {
+        renderDiaperCalc();
+        LS.set(s.slice(1), this.value);
+      });
     });
 
     /* ---- temperature */
@@ -2590,6 +2600,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 
     var fp = LS.get('formulaPrice', ''); if (fp && $('#formulaPrice')) $('#formulaPrice').value = fp;
     var fg = LS.get('formulaGram', ''); if (fg && $('#formulaGram')) $('#formulaGram').value = fg;
+    var fy = LS.get('formulaYield', ''); if (fy && $('#formulaYield')) $('#formulaYield').value = fy;
     var dp = LS.get('diaperPrice', ''); if (dp) $('#diaperPrice').value = dp;
     var dc = LS.get('diaperCountIn', ''); if (dc) $('#diaperCountIn').value = dc;
 
