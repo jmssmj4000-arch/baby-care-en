@@ -368,6 +368,10 @@ main{max-width:980px;margin:0 auto;padding:14px 16px 8px;min-width:0;position:re
 .med .act .ghost{padding:7px 11px;font-size:12px}
 .med .cd{font-family:var(--mono);font-size:12px;color:var(--ink-2);flex:1;text-align:right}
 .med .cd.hot{color:var(--red);font-weight:700}
+.med .med-top .badge{flex:none;white-space:nowrap}
+.med.blocked{border-color:var(--red)}
+.med .meta + .pf{margin-top:4px}
+.med .under-note{color:var(--apricot-d);font-weight:700}
 .warn-box{background:var(--red-soft);color:var(--ink-2);border-radius:12px;padding:10px 11px;font-size:11.5px;line-height:1.55;margin-top:10px}
 .warn-box b{color:var(--red)}
 
@@ -1383,9 +1387,14 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
       note: 'Relieves pain and fever. Does not treat inflammation. Never more than 5 doses in 24 hours.'
     },
     {
-      id: 'ibu', n: 'Ibuprofen', brand: 'Motrin / Advil Infant · 100 mg / 5 ml',
-      mgPerKg: [5, 10], conc: 20, gap: 6, maxDay: 4, from: 'from 6 months only',
-      note: 'Also reduces inflammation (ear pain, teething). Give with food. Not under 6 months, not when dehydrated or vomiting.'
+      id: 'ibu_inf', n: "Ibuprofen (Infants' Drops)", brand: "Infants' Motrin / Advil Drops · 50 mg / 1.25 ml",
+      mgPerKg: [5, 10], conc: 40, gap: 6, maxDay: 4, minMonths: 6, from: 'from 6 months only', isDrops: true,
+      note: 'Concentrated infant drops (40 mg/ml) — twice as strong as children\'s suspension. Always measure with the oral syringe provided and check your bottle label. Give with food. Not under 6 months, not when dehydrated or vomiting.'
+    },
+    {
+      id: 'ibu', n: "Ibuprofen (Children's Syrup)", brand: "Children's Motrin / Advil Suspension · 100 mg / 5 ml",
+      mgPerKg: [5, 10], conc: 20, gap: 6, maxDay: 4, minMonths: 6, from: 'from 6 months only',
+      note: 'Children\'s oral suspension (20 mg/ml) — half the strength of infant drops. Check your bottle label before dosing. Give with food. Not under 6 months, not when dehydrated or vomiting.'
     }
   ];
   var TEMP_PARTS = ['Armpit', 'Ear', 'Forehead', 'Rectal'];
@@ -1445,14 +1454,26 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 
   function renderMeds() {
     $('#medW').textContent = wtShort(S.weight);
+    var a = ageInfo();
+    var under6 = a.ok && a.months < 6;
     var html = MEDS.map(function (m) {
+      var blocked = !!(m.minMonths && under6 && a.months < m.minMonths);
+      var ageCheck = !!(m.minMonths && !a.ok);
+      var metaLine = esc(m.brand) + ' · ' + esc(m.from) + ' · every ' + m.gap + ' h · max ' + m.maxDay + ' doses a day';
+      if (blocked) {
+        return '<div class="med blocked"><div class="med-top"><h4>' + esc(m.n) + '</h4>' +
+          '<span class="badge hot">Not for under 6 months</span></div>' +
+          '<div class="meta">' + metaLine + '</div>' +
+          '<div class="warn-box"><b>Not for under 6 months</b> · Ibuprofen is not recommended under 6 months of age. Contact your paediatrician before giving any fever medicine.</div></div>';
+      }
       var lo = S.weight * m.mgPerKg[0] / m.conc;
       var hi = S.weight * m.mgPerKg[1] / m.conc;
       var range = num(lo, 1) === num(hi, 1) ? num(lo, 1) : num(lo, 1) + '–' + num(hi, 1);
-      var tsp = num(hi / 5, 1);
+      var small = m.isDrops ? m.conc + ' mg/ml · syringe' : 'top dose ≈ ' + num(hi / 5, 1) + ' tsp';
       return '<div class="med"><div class="med-top"><h4>' + esc(m.n) + '</h4>' +
-        '<span class="dose">' + range + ' ml<small>top dose ≈ ' + tsp + ' tsp</small></span></div>' +
-        '<div class="meta">' + esc(m.brand) + ' · ' + esc(m.from) + ' · every ' + m.gap + ' h · max ' + m.maxDay + ' doses a day</div>' +
+        '<span class="dose">' + range + ' ml<small>' + esc(small) + '</small></span></div>' +
+        '<div class="meta">' + metaLine + '</div>' +
+        (ageCheck ? '<div class="pf under-note">from 6 months only — enter birth date to verify age</div>' : '') +
         '<div class="pf" style="margin-top:4px">' + esc(m.note) + '</div>' +
         '<div class="act"><button class="ghost" data-med="' + esc(m.id) + '">Log a dose</button>' +
         '<span class="cd" id="cd-' + esc(m.id) + '">&nbsp;</span></div></div>';
@@ -1460,7 +1481,8 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
     html += '<div id="crossInfo" class="note" style="margin-top:4px"></div>';
     $('#medList').innerHTML = html;
     $('#medNote').innerHTML = 'Calculated for <b>' + wt(S.weight) + '</b>: acetaminophen <b>10–15 mg/kg</b>, ibuprofen <b>5–10 mg/kg</b>. ' +
-      'The doses assume the concentrations above — infant drops and children\'s suspension are often the same 160 mg/5 ml for acetaminophen but <b>not always</b>, so read your own bottle.';
+      'The doses assume the concentrations above — infant drops and children\'s suspension are often the same 160 mg/5 ml for acetaminophen but <b>not always</b>, so read your own bottle.' +
+      '<br><b>Check the strength</b> — infant ibuprofen drops (50 mg / 1.25 ml = <b>40 mg/ml</b>) are <b>twice as concentrated</b> as children\'s ibuprofen suspension (100 mg / 5 ml = <b>20 mg/ml</b>). Always measure infant drops with the oral syringe, never a teaspoon.';
     updateMedCountdowns();
   }
 
@@ -2299,6 +2321,8 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
       if (!b) return;
       var m = MEDS.filter(function (x) { return x.id === b.dataset.med; })[0];
       if (!m) return;
+      var ageNow = ageInfo();
+      if (m.minMonths && ageNow.ok && ageNow.months < m.minMonths) return;
       var ml = S.weight * ((m.mgPerKg[0] + m.mgPerKg[1]) / 2) / m.conc;
       logs.med.push({ ms: Date.now(), t: hhmm(new Date()), id: m.id, n: m.n, ml: Math.round(ml * 10) / 10 });
       saveLog('med'); updateMedCountdowns();
